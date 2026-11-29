@@ -1,19 +1,5 @@
 [
  {
-  "title": "Metro - Trasa 365 widoków na przyszłość",
-  "start": "2026-11-28T20:00:00",
-  "end": "2026-11-28T20:00:00",
-  "all_day": false,
-  "venue": "Gomunice",
-  "place": "Gomunice",
-  "category": "inne",
-  "url": "https://www.ebilet.pl/muzyka/rock/metro",
-  "times": [],
-  "source": "ebilet",
-  "confidence": "high",
-  "status": "active"
- },
- {
   "title": "My35ovitz",
   "start": "2027-03-12T20:00:00",
   "all_day": false,

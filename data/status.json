@@ -9,9 +9,9 @@
   },
   "mdk": {
    "ok": true,
-   "count": 113,
-   "titles": 33,
-   "fetched": 113,
+   "count": 107,
+   "titles": 32,
+   "fetched": 107,
    "dropped": {}
   },
   "radomsko_pl": {
@@ -37,9 +37,9 @@
   },
   "kamiensk": {
    "ok": true,
-   "count": 1,
-   "titles": 1,
-   "fetched": 1,
+   "count": 0,
+   "titles": 0,
+   "fetched": 0,
    "dropped": {}
   },
   "przedborz": {
@@ -51,21 +51,21 @@
   },
   "biletyna": {
    "ok": true,
-   "count": 46,
+   "count": 43,
    "titles": 25,
-   "fetched": 46,
+   "fetched": 43,
    "dropped": {}
   },
   "ebilet": {
    "ok": true,
-   "count": 2,
-   "titles": 2,
-   "fetched": 2,
+   "count": 1,
+   "titles": 1,
+   "fetched": 1,
    "dropped": {}
   }
  },
  "new": [
-  "80480fd9f0a83ebc"
+  "17dc5375472509c8"
  ],
  "to_complete": []
 }
