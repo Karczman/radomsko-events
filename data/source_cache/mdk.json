@@ -1,5 +1,19 @@
 [
  {
+  "title": "16.01. 2027 r.- Gala Noworoczna",
+  "start": "2027-01-16T17:00:00",
+  "all_day": false,
+  "venue": "MDK Radomsko",
+  "place": "Radomsko",
+  "category": "scena",
+  "url": "https://mdkradomsko.pl/skrót-wydarzenia/16-01-27-r-gala-noworoczna/",
+  "ticket_url": "https://www.kupbilecik.pl/imprezy/211349/Radomsko/Gala+operetkowo-musicalowa+-+Teatr+Muzyczny+Castello/",
+  "times": [],
+  "source": "mdk",
+  "confidence": "high",
+  "status": "active"
+ },
+ {
   "title": "„Przywracnie porządku”",
   "start": "2026-12-04T18:00:00",
   "all_day": false,
@@ -35,20 +49,6 @@
   "category": "scena",
   "url": "https://mdkradomsko.pl/skrót-wydarzenia/30-01-2027r-koncert-wiedenski-z-gwiazdami/",
   "ticket_url": "https://www.kupbilecik.pl/pl/event/219063/radomsko/noworoczny-koncert-wiedenski-z-gwiazdami-2027",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "16.01. 2027 r.- Gala Noworoczna",
-  "start": "2027-01-16T17:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "scena",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/16-01-27-r-gala-noworoczna/",
-  "ticket_url": "https://www.kupbilecik.pl/imprezy/211349/Radomsko/Gala+operetkowo-musicalowa+-+Teatr+Muzyczny+Castello/",
   "times": [],
   "source": "mdk",
   "confidence": "high",

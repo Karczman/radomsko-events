@@ -736,6 +736,22 @@
   "status": "active"
  },
  {
+  "title": "Universe - Tacy byliśmy jeszcze wczoraj...",
+  "start": "2027-03-20T20:00:00+01:00",
+  "end": "2027-03-20T21:30:00+01:00",
+  "all_day": false,
+  "venue": "Klub Muzyczny BOGART",
+  "place": "Gomunice",
+  "category": "scena",
+  "url": "https://biletyna.pl/koncert/Universe/Tacy-bylismy-jeszcze-wczoraj?eid=727988",
+  "ticket_url": "https://biletyna.pl/koncert/Universe/Tacy-bylismy-jeszcze-wczoraj?eid=727988",
+  "price_text": "100.89 zł",
+  "times": [],
+  "source": "biletyna",
+  "confidence": "high",
+  "status": "active"
+ },
+ {
   "title": "Kabaret Trzecia Strona Medalu - \"Kryzys złotego wieku\"",
   "start": "2027-01-08T19:00:00+01:00",
   "end": "2027-01-08T21:00:00+01:00",

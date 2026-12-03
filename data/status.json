@@ -30,9 +30,9 @@
   },
   "mbp": {
    "ok": true,
-   "count": 0,
-   "titles": 0,
-   "fetched": 0,
+   "count": 1,
+   "titles": 1,
+   "fetched": 1,
    "dropped": {}
   },
   "kamiensk": {
@@ -51,9 +51,9 @@
   },
   "biletyna": {
    "ok": true,
-   "count": 47,
-   "titles": 27,
-   "fetched": 47,
+   "count": 48,
+   "titles": 28,
+   "fetched": 48,
    "dropped": {}
   },
   "ebilet": {
@@ -65,8 +65,8 @@
   }
  },
  "new": [
-  "a9c2c77240e4966a",
-  "d43a1a69fe3fcd78"
+  "7229bf256c6982bf",
+  "404d151ab754816a"
  ],
  "to_complete": []
 }

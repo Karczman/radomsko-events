@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-02T15:08:23+01:00",
+ "generated": "2026-12-03T19:28:37+01:00",
  "events": [
+  {
+   "id": "7229bf256c6982bf",
+   "title": "Pierwszoklasiści z wizytą w Filii nr 3",
+   "start": "2026-12-03T00:00:00+01:00",
+   "all_day": true,
+   "venue": "Miejska Biblioteka Publiczna w Radomsku",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "biblioteka",
+   "url": "https://mbp-radomsko.pl/aktualnosci/wydarzenia/2016-pierwszoklasisci-z-wizyta-w-filii-nr-3",
+   "times": [],
+   "dates": [],
+   "source": "mbp",
+   "sources": [
+    "mbp"
+   ],
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "status": "active",
+   "confidence": "low"
+  },
   {
    "id": "d9dcdf9f8a5da9a0",
    "title": "27. Radomszczańskie Spotkania Integracyjne",
@@ -20,7 +43,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -57,7 +80,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -93,7 +116,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -116,7 +139,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -141,7 +164,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -164,7 +187,7 @@
     "mdk"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -190,7 +213,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -216,7 +239,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -239,7 +262,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -262,7 +285,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -288,7 +311,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -311,7 +334,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -334,7 +357,7 @@
     "przedborz"
    ],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -360,7 +383,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -383,7 +406,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -406,7 +429,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -437,7 +460,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -460,7 +483,7 @@
     "przedborz"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -494,7 +517,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -517,7 +540,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -550,7 +573,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -573,7 +596,7 @@
     "przedborz"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -607,7 +630,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -633,7 +656,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -658,7 +681,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -685,7 +708,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -730,7 +753,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -772,7 +795,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -797,7 +820,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -828,7 +851,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -858,7 +881,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -882,7 +905,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -908,7 +931,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -932,7 +955,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -958,7 +981,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -985,7 +1008,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1009,7 +1032,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1036,7 +1059,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1063,7 +1086,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1089,7 +1112,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1115,7 +1138,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1139,7 +1162,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1166,7 +1189,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1193,7 +1216,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1219,7 +1242,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1245,7 +1268,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1271,7 +1294,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1297,7 +1320,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1323,7 +1346,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1350,7 +1373,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1376,7 +1399,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1403,7 +1426,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1430,7 +1453,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1456,7 +1479,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1482,7 +1505,33 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "404d151ab754816a",
+   "title": "Universe - Tacy byliśmy jeszcze wczoraj...",
+   "start": "2027-03-20T20:00:00+01:00",
+   "end": "2027-03-20T21:30:00+01:00",
+   "all_day": false,
+   "venue": "Klub Muzyczny BOGART",
+   "place": "Gomunice",
+   "lat": 51.16667,
+   "lon": 19.48333,
+   "distance_km": 11.4,
+   "category": "okolice",
+   "url": "https://biletyna.pl/koncert/Universe/Tacy-bylismy-jeszcze-wczoraj?eid=727988",
+   "ticket_url": "https://biletyna.pl/koncert/Universe/Tacy-bylismy-jeszcze-wczoraj?eid=727988",
+   "price_text": "100.89 zł",
+   "times": [],
+   "dates": [],
+   "source": "biletyna",
+   "sources": [
+    "biletyna"
+   ],
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1508,7 +1557,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1534,7 +1583,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1560,7 +1609,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1583,7 +1632,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1606,7 +1655,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   },
@@ -1633,7 +1682,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "status": "active",
    "confidence": "high"
   }
