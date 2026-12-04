@@ -1,248 +1,6 @@
 {
- "generated": "2026-12-03T19:28:37+01:00",
+ "generated": "2026-12-05T00:31:50+01:00",
  "events": [
-  {
-   "id": "7229bf256c6982bf",
-   "title": "Pierwszoklasiści z wizytą w Filii nr 3",
-   "start": "2026-12-03T00:00:00+01:00",
-   "all_day": true,
-   "venue": "Miejska Biblioteka Publiczna w Radomsku",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "biblioteka",
-   "url": "https://mbp-radomsko.pl/aktualnosci/wydarzenia/2016-pierwszoklasisci-z-wizyta-w-filii-nr-3",
-   "times": [],
-   "dates": [],
-   "source": "mbp",
-   "sources": [
-    "mbp"
-   ],
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "low"
-  },
-  {
-   "id": "d9dcdf9f8a5da9a0",
-   "title": "27. Radomszczańskie Spotkania Integracyjne",
-   "start": "2026-12-03T10:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "inne",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/03-12-2026r-27-radomszczanskie-spotkania-integracyjne/",
-   "times": [],
-   "dates": [],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "42d92d7d8939b857",
-   "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
-   "start": "2026-12-03T15:00:00+01:00",
-   "end": "2026-12-10T17:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-   "times": [
-    "10:30",
-    "13:00",
-    "15:00",
-    "17:00"
-   ],
-   "dates": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "99663935c406ab36",
-   "title": "VIOLETTA VILLAS / 2D",
-   "start": "2026-12-03T19:00:00+01:00",
-   "end": "2026-12-10T19:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/violetta-villas-2d/",
-   "times": [
-    "19:00",
-    "20:30"
-   ],
-   "dates": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "1d4dab145e0db923",
-   "title": "Mikołajki w bibliotece",
-   "start": "2026-12-04T10:00:00+01:00",
-   "end": "2026-12-04T12:00:00+01:00",
-   "all_day": false,
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "inne",
-   "url": "https://www.radomsko.pl/",
-   "times": [],
-   "dates": [],
-   "source": "radomsko_pl",
-   "sources": [
-    "radomsko_pl"
-   ],
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "9b5c25801f5f1533",
-   "title": "WERNISAŻ WYSTAWY MALARSTWA PAWŁA I STANISŁAWA MICHALSKICH",
-   "start": "2026-12-04T17:00:00+01:00",
-   "end": "2026-12-04T18:00:00+01:00",
-   "all_day": false,
-   "venue": "Muzeum Regionalne w Radomsku",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "inne",
-   "url": "https://muzeum.radomsko.pl/wernisaz-wystawy-malarstwa-pawla-i-stanislawa-michalskich-04-12-2026-r-piatek/",
-   "times": [],
-   "dates": [],
-   "source": "muzeum",
-   "sources": [
-    "muzeum",
-    "radomsko_pl"
-   ],
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "f0add875ea405f38",
-   "title": "„Przywracnie porządku”",
-   "start": "2026-12-04T18:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "scena",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/04-12-2026r-przywracnie-porzadku/",
-   "times": [],
-   "dates": [],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "a9c2c77240e4966a",
-   "title": "Koncert zespołu Cyklotron",
-   "start": "2026-12-04T20:00:00+01:00",
-   "end": "2026-12-04T21:30:00+01:00",
-   "all_day": false,
-   "venue": "Bourbon Street Pub",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "scena",
-   "url": "https://biletyna.pl/koncert/Cyklotron?eid=727547",
-   "ticket_url": "https://biletyna.pl/koncert/Cyklotron?eid=727547",
-   "price_text": "30 zł",
-   "times": [],
-   "dates": [],
-   "source": "biletyna",
-   "sources": [
-    "biletyna"
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "277d45837313f049",
-   "title": "Sztywny Pal Azji - 40 lat na scenie",
-   "start": "2026-12-04T20:00:00+01:00",
-   "end": "2026-12-04T21:30:00+01:00",
-   "all_day": false,
-   "venue": "Klub Muzyczny BOGART",
-   "place": "Gomunice",
-   "lat": 51.16667,
-   "lon": 19.48333,
-   "distance_km": 11.4,
-   "category": "okolice",
-   "url": "https://biletyna.pl/koncert/Sztywny-Pal-Azji/40-lat-na-scenie?eid=672242",
-   "ticket_url": "https://biletyna.pl/koncert/Sztywny-Pal-Azji/40-lat-na-scenie?eid=672242",
-   "price_text": "95.58 zł",
-   "times": [],
-   "dates": [],
-   "source": "biletyna",
-   "sources": [
-    "biletyna"
-   ],
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-12-03",
-   "status": "active",
-   "confidence": "high"
-  },
   {
    "id": "7907295599f1bd20",
    "title": "Warsztaty rękodzieła",
@@ -262,7 +20,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -285,7 +43,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -311,7 +69,41 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "99663935c406ab36",
+   "title": "VIOLETTA VILLAS / 2D",
+   "start": "2026-12-05T20:30:00+01:00",
+   "end": "2026-12-10T19:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "kino",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/violetta-villas-2d/",
+   "times": [
+    "19:00",
+    "20:30"
+   ],
+   "dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -334,7 +126,42 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "42d92d7d8939b857",
+   "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
+   "start": "2026-12-06T10:30:00+01:00",
+   "end": "2026-12-10T17:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "kino",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
+   "times": [
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00"
+   ],
+   "dates": [
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-11-18",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -357,7 +184,7 @@
     "przedborz"
    ],
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -375,7 +202,7 @@
    "category": "okolice",
    "url": "https://biletyna.pl/spektakl/Podroz-Poslubna-plus?eid=708963",
    "ticket_url": "https://biletyna.pl/spektakl/Podroz-Poslubna-plus?eid=708963",
-   "price_text": "145.37 zł",
+   "price_text": "155.99 zł",
    "times": [],
    "dates": [],
    "source": "biletyna",
@@ -383,7 +210,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -406,7 +233,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -429,7 +256,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -460,7 +287,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -483,7 +310,7 @@
     "przedborz"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -517,7 +344,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -540,7 +367,7 @@
     "radomsko_pl"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -573,7 +400,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -596,7 +423,7 @@
     "przedborz"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -630,7 +457,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -656,7 +483,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -681,7 +508,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -708,7 +535,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -753,7 +580,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -795,7 +622,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -820,7 +647,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -851,7 +678,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -881,7 +708,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -905,7 +732,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -931,7 +758,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -955,7 +782,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -981,7 +808,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1008,7 +835,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1032,7 +859,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1059,7 +886,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1086,7 +913,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1112,7 +939,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1138,7 +965,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1162,7 +989,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1189,7 +1016,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1216,7 +1043,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1242,7 +1069,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1268,7 +1095,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1294,7 +1121,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1320,7 +1147,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1346,7 +1173,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1373,7 +1200,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1399,7 +1226,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1426,7 +1253,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1453,7 +1280,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1479,7 +1306,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1505,7 +1332,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1531,7 +1358,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1557,7 +1384,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1583,7 +1410,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1609,7 +1436,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1632,7 +1459,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1655,7 +1482,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   },
@@ -1682,7 +1509,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"
   }

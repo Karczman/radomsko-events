@@ -9,30 +9,37 @@
   },
   "mdk": {
    "ok": true,
-   "count": 100,
-   "titles": 31,
-   "fetched": 100,
-   "dropped": {}
+   "count": 92,
+   "titles": 29,
+   "fetched": 96,
+   "dropped": {
+    "past": 4
+   }
   },
   "radomsko_pl": {
    "ok": true,
-   "count": 6,
-   "titles": 6,
+   "count": 4,
+   "titles": 4,
    "fetched": 6,
-   "dropped": {}
+   "dropped": {
+    "past": 2
+   }
   },
   "muzeum": {
-   "ok": true,
+   "ok": false,
+   "error": "ReadTimeout: The read operation timed out",
+   "first_failure": "2026-12-05",
+   "stale": true,
+   "stale_reason": "błąd pobierania",
+   "stale_since": "2026-12-05",
    "count": 1,
-   "titles": 1,
-   "fetched": 1,
-   "dropped": {}
+   "titles": 1
   },
   "mbp": {
    "ok": true,
-   "count": 1,
-   "titles": 1,
-   "fetched": 1,
+   "count": 0,
+   "titles": 0,
+   "fetched": 0,
    "dropped": {}
   },
   "kamiensk": {
@@ -51,9 +58,9 @@
   },
   "biletyna": {
    "ok": true,
-   "count": 48,
-   "titles": 28,
-   "fetched": 48,
+   "count": 45,
+   "titles": 26,
+   "fetched": 45,
    "dropped": {}
   },
   "ebilet": {
@@ -64,9 +71,6 @@
    "dropped": {}
   }
  },
- "new": [
-  "7229bf256c6982bf",
-  "404d151ab754816a"
- ],
+ "new": [],
  "to_complete": []
 }
