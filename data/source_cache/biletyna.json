@@ -544,22 +544,6 @@
   "status": "active"
  },
  {
-  "title": "Kasia Kowalska",
-  "start": "2026-12-05T20:00:00+01:00",
-  "end": "2026-12-05T21:30:00+01:00",
-  "all_day": false,
-  "venue": "Klub Muzyczny BOGART",
-  "place": "Gomunice",
-  "category": "scena",
-  "url": "https://biletyna.pl/koncert/Kasia-Kowalska?eid=704300",
-  "ticket_url": "https://biletyna.pl/koncert/Kasia-Kowalska?eid=704300",
-  "price_text": "2 zł",
-  "times": [],
-  "source": "biletyna",
-  "confidence": "high",
-  "status": "active"
- },
- {
   "title": "Podróż poślubna +, czyli wakacje z promocji",
   "start": "2026-12-06T17:00:00+01:00",
   "end": "2026-12-06T19:00:00+01:00",

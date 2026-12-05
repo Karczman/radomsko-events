@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:31:50+01:00",
+ "generated": "2026-12-05T23:50:56+01:00",
  "events": [
   {
    "id": "7907295599f1bd20",
@@ -43,32 +43,6 @@
     "mdk"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-05",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "e3e55f09a2dfe581",
-   "title": "Kasia Kowalska",
-   "start": "2026-12-05T20:00:00+01:00",
-   "end": "2026-12-05T21:30:00+01:00",
-   "all_day": false,
-   "venue": "Klub Muzyczny BOGART",
-   "place": "Gomunice",
-   "lat": 51.16667,
-   "lon": 19.48333,
-   "distance_km": 11.4,
-   "category": "okolice",
-   "url": "https://biletyna.pl/koncert/Kasia-Kowalska?eid=704300",
-   "ticket_url": "https://biletyna.pl/koncert/Kasia-Kowalska?eid=704300",
-   "price_text": "2 zł",
-   "times": [],
-   "dates": [],
-   "source": "biletyna",
-   "sources": [
-    "biletyna"
-   ],
-   "first_seen": "2026-10-09",
    "last_seen": "2026-12-05",
    "status": "active",
    "confidence": "high"

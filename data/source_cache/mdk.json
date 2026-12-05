@@ -14,19 +14,6 @@
   "status": "active"
  },
  {
-  "title": "„Przywracnie porządku”",
-  "start": "2026-12-04T18:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "scena",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/04-12-2026r-przywracnie-porzadku/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
   "title": "KONCERT RADOMNSZCZAŃSKIEJ ORKIESTRY KARNAWAŁOWEJ – P.GŁADKI",
   "start": "2027-01-03T19:30:00",
   "all_day": false,
@@ -814,32 +801,6 @@
  },
  {
   "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
-  "start": "2026-12-04T15:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
-  "start": "2026-12-04T17:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
   "start": "2026-12-06T10:30:00",
   "all_day": false,
   "venue": "MDK Radomsko",
@@ -1002,19 +963,6 @@
   "place": "Radomsko",
   "category": "kino",
   "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "VIOLETTA VILLAS / 2D",
-  "start": "2026-12-04T19:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/violetta-villas-2d/",
   "times": [],
   "source": "mdk",
   "confidence": "high",
