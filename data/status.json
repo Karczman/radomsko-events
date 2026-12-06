@@ -9,16 +9,16 @@
   },
   "mdk": {
    "ok": true,
-   "count": 92,
-   "titles": 29,
-   "fetched": 92,
+   "count": 90,
+   "titles": 28,
+   "fetched": 90,
    "dropped": {}
   },
   "radomsko_pl": {
    "ok": true,
-   "count": 4,
-   "titles": 4,
-   "fetched": 4,
+   "count": 3,
+   "titles": 3,
+   "fetched": 3,
    "dropped": {}
   },
   "muzeum": {
@@ -51,9 +51,9 @@
   },
   "biletyna": {
    "ok": true,
-   "count": 44,
-   "titles": 25,
-   "fetched": 44,
+   "count": 43,
+   "titles": 24,
+   "fetched": 43,
    "dropped": {}
   },
   "ebilet": {
