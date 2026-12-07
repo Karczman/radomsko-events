@@ -29,24 +29,38 @@ def extract_jsonld(html: str) -> list:
     for node in LexborHTMLParser(html).css('script[type="application/ld+json"]'):
         try:
             out.append(json.loads(node.text(strip=False)))
-        except json.JSONDecodeError:
+        except (json.JSONDecodeError, RecursionError):  # skrajnie zagnieżdżony blok = uszkodzony
             continue
     return out
 
 
-def _walk(obj) -> Iterator[dict]:
-    if isinstance(obj, list):
-        for item in obj:
-            yield from _walk(item)
-    elif isinstance(obj, dict):
-        types = obj.get("@type")
-        types = [types] if isinstance(types, str) else (types or [])
-        if any(t.endswith("Event") for t in types):
-            yield obj
-            return
-        for value in obj.values():
-            if isinstance(value, list | dict):
-                yield from _walk(value)
+MAX_DEPTH = 32          # realne JSON-LD ma kilka poziomów; głębiej to śmieci albo atak
+MAX_NODES = 100_000
+
+
+def _is_event(obj: dict) -> bool:
+    types = obj.get("@type")
+    types = [types] if isinstance(types, str) else (types if isinstance(types, list) else [])
+    return any(isinstance(t, str) and t.endswith("Event") for t in types)
+
+
+def _walk(root) -> Iterator[dict]:
+    """Obiekty `…Event` w kolejności dokumentu. Iteracyjnie, z limitem głębokości i liczby węzłów,
+    więc złośliwie zagnieżdżony JSON nie wywoła RecursionError poza izolacją rekordów."""
+    stack: list[tuple[object, int]] = [(root, 0)]
+    seen = 0
+    while stack:
+        obj, depth = stack.pop()
+        seen += 1
+        if depth > MAX_DEPTH or seen > MAX_NODES:
+            continue
+        if isinstance(obj, list):
+            stack.extend((item, depth + 1) for item in reversed(obj))
+        elif isinstance(obj, dict):
+            if _is_event(obj):
+                yield obj
+                continue
+            stack.extend((v, depth + 1) for v in reversed(list(obj.values())) if isinstance(v, list | dict))
 
 
 def _dt(value: str | None) -> datetime | None:

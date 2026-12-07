@@ -207,3 +207,34 @@ def test_page_makes_no_third_party_requests():
     csp = re.search(r'Content-Security-Policy" content="([^"]+)"', html).group(1)
     assert "googleapis" not in csp and "gstatic" not in csp and "font-src 'self'" in csp
     assert (WEB / "OFL-bricolage-grotesque.txt").exists()  # licencja OFL wymaga dołączenia jej do czcionki
+
+
+def test_deeply_nested_or_malformed_jsonld_does_not_escape_the_parser():
+    """Regresja (audyt 2026-12-07, C3): 50 000 poziomów zagnieżdżenia → RecursionError poza izolacją."""
+    from sources.jsonld import parse_jsonld_events, parse_jsonld_html
+    deep = '<script type="application/ld+json">' + "[" * 50000 + "]" * 50000 + "</script>"
+    valid = ('<script type="application/ld+json">'
+             '{"@type":"Event","name":"Dobre","startDate":"2026-11-01T18:00:00"}</script>')
+    assert [e.title for e in parse_jsonld_html(deep + valid, "x")] == ["Dobre"]
+    nested = {"@graph": [{"a": {"b": {"c": {"@type": "Event", "name": "Głęboko", "startDate": "2026-11-01T18:00"}}}}]}
+    assert [e.title for e in parse_jsonld_events([nested], "x")] == ["Głęboko"]
+    very_deep: dict = {"@type": "Event", "name": "Za głęboko", "startDate": "2026-11-01T18:00"}
+    for _ in range(100):
+        very_deep = {"x": very_deep}
+    weird = [{"@type": [1, None]}, {"@type": {"a": 1}}, very_deep]
+    assert parse_jsonld_events(weird, "x") == []
+
+
+def test_one_poisoned_listing_url_does_not_drop_the_others():
+    from sources.listing import JsonLdListingSource
+
+    class Fake:
+        def get(self, url, **kw):
+            if "zle" in url:
+                raise RuntimeError("503")
+            return type("R", (), {"text": '<script type="application/ld+json">{"@type":"Event","name":"A",'
+                                          '"startDate":"2026-11-01T18:00:00"}</script>'})()
+    src = JsonLdListingSource("biletyna", ["https://a.pl/zle", "https://a.pl/ok"])
+    assert [e.title for e in src.fetch(Fake())] == ["A"]
+    with pytest.raises(RuntimeError):
+        JsonLdListingSource("biletyna", ["https://a.pl/zle"]).fetch(Fake())  # wszystkie zawiodły: błąd dalej
