@@ -78,3 +78,17 @@ def test_daily_schedule_avoids_top_of_hour_and_is_gated():
     assert "needs.deploy.result == 'success'" in jobs["notify"]["if"]
     assert jobs["notify"]["steps"][-1]["env"]["DIGEST_TODAY"] == "${{ needs.gate.outputs.day }}"
     assert jobs["gate"]["permissions"] == {"actions": "read"}
+
+
+def test_build_job_does_not_keep_write_token_while_parsing_untrusted_pages():
+    """Audyt N2: token z prawem zapisu był w .git/config podczas parsowania obcych danych."""
+    import yaml
+
+    wf = yaml.safe_load((ROOT / ".github/workflows/daily.yml").read_text("utf-8"))
+    steps = wf["jobs"]["build"]["steps"]
+    checkout = next(s for s in steps if "actions/checkout" in s.get("uses", ""))
+    assert checkout["with"]["persist-credentials"] is False
+    token_steps = [s.get("name") for s in steps if "github.token" in str(s.get("env", {}))]
+    assert token_steps == ["Commit danych, jeśli się zmieniły"]
+    build_step = next(s for s in steps if s.get("run") == "python -m core.build")
+    assert "env" not in build_step
