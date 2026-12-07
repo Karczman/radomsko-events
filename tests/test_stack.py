@@ -92,3 +92,20 @@ def test_build_job_does_not_keep_write_token_while_parsing_untrusted_pages():
     assert token_steps == ["Commit danych, jeśli się zmieniły"]
     build_step = next(s for s in steps if s.get("run") == "python -m core.build")
     assert "env" not in build_step
+
+
+def test_dependabot_automerge_is_safe_and_limited():
+    """Scalanie tylko po zielonym CI, tylko PR Dependabota, dokładnie przetestowany commit, bez kodu z PR."""
+    import yaml
+
+    text = (ROOT / ".github/workflows/dependabot-automerge.yml").read_text("utf-8")
+    wf = yaml.safe_load(text)
+    assert wf[True] == {"workflow_run": {"workflows": ["ci"], "types": ["completed"]}}
+    assert wf["permissions"] == {}
+    job = wf["jobs"]["merge"]
+    for cond in ("conclusion == 'success'", "event == 'pull_request'", "actor.login == 'dependabot[bot]'"):
+        assert cond in job["if"]
+    assert "--match-head-commit" in text and "actions/checkout" not in text
+    deps = yaml.safe_load((ROOT / ".github/dependabot.yml").read_text("utf-8"))
+    for update in deps["updates"]:
+        assert {"dependency-name": "*", "update-types": ["version-update:semver-major"]} in update["ignore"]

@@ -1,4 +1,5 @@
-# Aktualizacje zależności przez PR (CI musi przejść przed scaleniem; brak automatycznego scalania).
+# Aktualizacje zależności przez PR. Po zielonym CI (testy, pip check, pip-audit) PR scala workflow
+# `dependabot-automerge`. Duże wersje (major) są pomijane: wymagają przeglądu przez człowieka.
 # Akcje są przypięte do SHA, więc bez Dependabota nie dostawałyby poprawek bezpieczeństwa.
 version: 2
 updates:
@@ -9,6 +10,9 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /
     schedule:
@@ -19,3 +23,6 @@ updates:
       python:
         patterns: ["*"]
     open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
