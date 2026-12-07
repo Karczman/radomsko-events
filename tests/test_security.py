@@ -137,19 +137,75 @@ def test_unreachable_robots_txt_means_disallow_rfc9309():
         _fetcher(handler).get("https://a.pl/x")
 
 
-def test_redirect_to_other_domain_respects_its_robots_txt():
+def _redirecting(targets, requested, robots="User-agent: *\nDisallow: /private/"):
+    """a.pl przekierowuje /go na `targets[0]`; każda inna domena serwuje robots.txt i treść."""
     def handler(req):
+        requested.append(str(req.url))
         if req.url.host == "a.pl":
             if req.url.path == "/robots.txt":
                 return httpx.Response(404)
-            return httpx.Response(302, headers={"location": "https://b.pl/private/x"})
+            if req.url.path == "/go":
+                return httpx.Response(302, headers={"location": targets[0]})
+            return httpx.Response(200, text="a-ok")
         if req.url.path == "/robots.txt":
-            rules = "User-agent: *\nDisallow: /private/"
-            return httpx.Response(200, text=rules, headers={"content-type": "text/plain"})
-        return httpx.Response(200, text="secret")
-    with pytest.raises(RobotsDisallowed):
-        _fetcher(handler).get("https://a.pl/go")
+            return httpx.Response(200, text=robots, headers={"content-type": "text/plain"})
+        return httpx.Response(200, text="treść " + req.url.path)
+    return handler
 
+
+def test_redirect_to_other_domain_checks_its_robots_txt_before_fetching():
+    """Regresja (audyt N1): robots.txt celu przekierowania był sprawdzany dopiero po pobraniu strony."""
+    requested = []
+    with pytest.raises(RobotsDisallowed):
+        _fetcher(_redirecting(["https://b.pl/private/x"], requested)).get("https://a.pl/go")
+    assert "https://b.pl/private/x" not in requested and "https://b.pl/robots.txt" in requested
+
+
+@pytest.mark.parametrize("target", [
+    "http://b.pl/x",                                  # obniżenie do http
+    "https://169.254.169.254/latest/meta-data/",      # metadane chmury
+    "http://169.254.169.254/latest/meta-data/",
+    "https://127.0.0.1/admin", "https://[::1]/", "https://10.0.0.5/", "https://192.168.1.1/",
+    "https://localhost/", "https://metadata.google.internal/",
+])
+def test_redirect_to_unsafe_target_is_refused_without_fetching(target):
+    """Regresja (audyt C4): przekierowania prowadziły na http:// i adresy link-local."""
+    from sources.base import UnsafeURL
+    requested = []
+    with pytest.raises(UnsafeURL):
+        _fetcher(_redirecting([target], requested)).get("https://a.pl/go")
+    assert requested == ["https://a.pl/robots.txt", "https://a.pl/go"]
+
+
+def test_safe_redirects_work_relative_and_cross_domain():
+    requested = []
+    f = _fetcher(_redirecting(["/inna-strona"], requested))
+    assert f.get("https://a.pl/go").text == "a-ok"
+    assert _fetcher(_redirecting(["https://b.pl/publiczna"], [])).get("https://a.pl/go").text == "treść /publiczna"
+
+
+def test_redirect_loop_is_cut():
+    from sources.base import UnsafeURL
+
+    def loop(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        return httpx.Response(302, headers={"location": "/znowu"})
+    with pytest.raises(UnsafeURL, match="przekierowań"):
+        _fetcher(loop).get("https://a.pl/start")
+
+
+def test_robots_txt_redirects_are_followed_like_rfc9309_says():
+    def handler(req):
+        if req.url.host == "a.pl" and req.url.path == "/robots.txt":
+            return httpx.Response(301, headers={"location": "https://www.a.pl/robots.txt"})
+        if req.url.host == "www.a.pl" and req.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nDisallow: /tajne/", headers={"content-type": "text/plain"})
+        return httpx.Response(200, text="ok")
+    f = _fetcher(handler)
+    assert f.get("https://a.pl/jawne").text == "ok"
+    with pytest.raises(RobotsDisallowed):
+        f.get("https://a.pl/tajne/x")
 
 def test_frontend_never_uses_html_sinks_and_validates_links():
     js = (WEB / "app.js").read_text("utf-8")

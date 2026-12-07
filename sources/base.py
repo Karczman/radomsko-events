@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
+import ipaddress
 import logging
 import time
 import urllib.robotparser
 from abc import ABC, abstractmethod
 from collections.abc import Callable, Iterable
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 import httpx
 
@@ -15,6 +16,29 @@ from core.models import RawEvent
 
 log = logging.getLogger(__name__)
 USER_AGENT = "radomsko-events/1.0 (+https://github.com/Karczman/radomsko-events)"
+
+
+class UnsafeURL(Exception):
+    """Adres, którego nie pobieramy: nie-HTTPS, localhost albo adres prywatny/link-local (SSRF, np. przez
+    przekierowanie na 169.254.169.254) lub pętla przekierowań."""
+
+
+REDIRECT_CODES = (301, 302, 303, 307, 308)
+
+
+def check_url_is_public_https(url: str) -> None:
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower().rstrip(".")
+    if parts.scheme != "https":
+        raise UnsafeURL(f"tylko https: {url}")
+    if not host or host == "localhost" or host.endswith((".localhost", ".local", ".internal")):
+        raise UnsafeURL(f"host lokalny: {url}")
+    try:
+        ip = ipaddress.ip_address(host.strip("[]"))
+    except ValueError:
+        return  # nazwa domenowa
+    if not ip.is_global:
+        raise UnsafeURL(f"adres niepubliczny: {url}")
 
 
 class RobotsDisallowed(Exception):
@@ -38,8 +62,7 @@ class Fetcher:
         self.min_interval = min_interval
         self.retries = retries
         self.client = client or httpx.Client(
-            headers={"User-Agent": user_agent}, timeout=timeout, follow_redirects=True,
-            max_redirects=self.MAX_REDIRECTS,
+            headers={"User-Agent": user_agent}, timeout=timeout, follow_redirects=False,
         )
         self._last: dict[str, float] = {}
         self._robots: dict[str, urllib.robotparser.RobotFileParser | str | None] = {}
@@ -53,10 +76,9 @@ class Fetcher:
     def _robots_for(self, scheme: str, host: str) -> urllib.robotparser.RobotFileParser | str | None:
         """RobotFileParser, None (brak pliku = brak ograniczeń) albo _DISALLOW_ALL (serwer niedostępny)."""
         if host not in self._robots:
-            self._wait(host)
             try:
-                resp = self._read(f"{scheme}://{host}/robots.txt")
-            except (httpx.HTTPError, ResponseTooLarge):
+                resp = self._read_robots(f"{scheme}://{host}/robots.txt")
+            except (httpx.HTTPError, ResponseTooLarge, UnsafeURL):
                 self._robots[host] = _DISALLOW_ALL
                 return _DISALLOW_ALL
             if resp.status_code >= 500 or resp.status_code == 429:
@@ -69,6 +91,20 @@ class Fetcher:
             self._robots[host] = result
         return self._robots[host]
 
+    def _read_robots(self, url: str) -> httpx.Response:
+        """robots.txt z podążaniem za maks. 5 przekierowaniami (RFC 9309 2.3.1.2), każde sprawdzone jak zwykły
+        adres. Niebezpieczne przekierowanie = UnsafeURL = traktujemy jak niedostępny plik (zakaz)."""
+        current = url
+        for _ in range(5 + 1):
+            check_url_is_public_https(current)
+            self._wait(urlsplit(current).netloc)
+            resp = self._read(current)
+            location = resp.headers.get("location")
+            if resp.status_code not in REDIRECT_CODES or not location:
+                return resp
+            current = urljoin(current, location)
+        raise UnsafeURL(f"za dużo przekierowań robots.txt: {url}")
+
     def _check_robots(self, url: str) -> None:
         parts = urlsplit(url)
         rp = self._robots_for(parts.scheme, parts.netloc)
@@ -77,7 +113,7 @@ class Fetcher:
 
     def _read(self, url: str, **kwargs) -> httpx.Response:
         """GET z limitem rozmiaru: czytamy strumieniowo i przerywamy po przekroczeniu MAX_BYTES."""
-        with self.client.stream("GET", url, **kwargs) as resp:
+        with self.client.stream("GET", url, follow_redirects=False, **kwargs) as resp:
             declared = resp.headers.get("content-length")
             if declared and declared.isdigit() and int(declared) > self.MAX_BYTES:
                 raise ResponseTooLarge(f"{url}: {declared} B")
@@ -93,17 +129,31 @@ class Fetcher:
                                   request=httpx.Request("GET", resp.url))
 
     def get(self, url: str, **kwargs) -> httpx.Response:
-        self._check_robots(url)
+        """GET z ręczną obsługą przekierowań: przed KAŻDYM skokiem sprawdzamy, czy adres jest publiczny
+        i HTTPS, oraz robots.txt jego domeny, a dopiero potem pobieramy stronę."""
+        current = url
+        for _ in range(self.MAX_REDIRECTS + 1):
+            check_url_is_public_https(current)
+            self._check_robots(current)
+            resp = self._get_once(current, **kwargs)
+            location = resp.headers.get("location")
+            if resp.status_code in REDIRECT_CODES and location:
+                current = urljoin(str(resp.url), location)
+                kwargs.pop("params", None)  # parametry są już w adresie docelowym
+                continue
+            resp.raise_for_status()
+            return resp
+        raise UnsafeURL(f"za dużo przekierowań: {url}")
+
+    def _get_once(self, url: str, **kwargs) -> httpx.Response:
+        """Jedno zapytanie (bez podążania za przekierowaniem) z ponawianiem przy 5xx/429/błędzie sieci."""
         host = urlsplit(url).netloc
         last_exc: Exception | None = None
         for attempt in range(self.retries):
             self._wait(host)
             try:
                 resp = self._read(url, **kwargs)
-                if str(resp.url) != url and urlsplit(str(resp.url)).netloc != host:
-                    self._check_robots(str(resp.url))  # przekierowanie na inną domenę: jej robots.txt też
                 if resp.status_code < 500 and resp.status_code != 429:
-                    resp.raise_for_status()
                     return resp
                 last_exc = httpx.HTTPStatusError(str(resp.status_code), request=resp.request, response=resp)
             except httpx.TransportError as exc:
