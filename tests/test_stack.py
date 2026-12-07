@@ -35,7 +35,7 @@ def test_dev_lock_uses_exactly_the_runtime_versions():
 
 
 def test_every_locked_package_has_hashes():
-    for name in ("requirements.txt", "requirements-dev.txt"):
+    for name in ("requirements.txt", "requirements-dev.txt", "requirements-audit.txt"):
         blocks = re.split(r"\n(?=[A-Za-z0-9_.-]+==)", (ROOT / name).read_text("utf-8"))
         for block in blocks[1:]:
             assert "--hash=sha256:" in block, f"{name}: pakiet bez sumy kontrolnej: {block.splitlines()[0]}"
@@ -49,6 +49,14 @@ def test_python_version_is_consistent_everywhere():
             assert version == "3.12", f"{wf.name}: Python {version}"
     for lock in ("requirements.txt", "requirements-dev.txt"):
         assert "--python-version 3.12" in (ROOT / lock).read_text("utf-8")[:400]
+
+
+def test_ci_scans_locked_dependencies_for_known_vulnerabilities():
+    """Regresja (audyt 2026-12-07): certifi z podatnością czekał miesiąc na scalenie poprawki."""
+    ci = (ROOT / ".github/workflows/ci.yml").read_text("utf-8")
+    assert "pip-audit --strict" in ci and "requirements-audit.txt" in ci
+    assert "-r requirements.txt" in ci.split("pip-audit --strict", 1)[1].splitlines()[0]
+    assert "pip-audit" in (ROOT / "scripts/requirements-audit.in").read_text("utf-8")
 
 
 def test_workflows_verify_dependency_consistency():

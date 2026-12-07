@@ -9,4 +9,5 @@ cd "$(dirname "$0")/.."
 common=(--generate-hashes --python-version 3.12 --universal -q)
 uv pip compile pyproject.toml "${common[@]}" "$@" -o requirements.txt
 uv pip compile pyproject.toml --extra dev -c requirements.txt "${common[@]}" "$@" -o requirements-dev.txt
-echo "Zaktualizowano requirements.txt i requirements-dev.txt. Uruchom testy przed commitem."
+uv pip compile scripts/requirements-audit.in "${common[@]}" "$@" -o requirements-audit.txt
+echo "Zaktualizowano requirements.txt, requirements-dev.txt i requirements-audit.txt. Uruchom testy przed commitem."

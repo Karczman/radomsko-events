@@ -30,5 +30,10 @@ jobs:
       - run: pip install --require-hashes -r requirements-dev.txt
       - name: Spójność zależności (np. pydantic i pydantic-core)
         run: python -m pip check
+      - name: Znane podatności w zależnościach (pip-audit, osobne środowisko)
+        run: |
+          python -m venv /tmp/audit
+          /tmp/audit/bin/pip install --require-hashes -r requirements-audit.txt
+          /tmp/audit/bin/pip-audit --strict --disable-pip --require-hashes -r requirements.txt -r requirements-dev.txt
       - run: python -m ruff check .
       - run: python -m pytest -q
