@@ -9,16 +9,16 @@
   },
   "mdk": {
    "ok": true,
-   "count": 90,
-   "titles": 28,
-   "fetched": 90,
+   "count": 82,
+   "titles": 27,
+   "fetched": 82,
    "dropped": {}
   },
   "radomsko_pl": {
    "ok": true,
-   "count": 3,
-   "titles": 3,
-   "fetched": 3,
+   "count": 2,
+   "titles": 2,
+   "fetched": 2,
    "dropped": {}
   },
   "muzeum": {
@@ -44,9 +44,9 @@
   },
   "przedborz": {
    "ok": true,
-   "count": 3,
-   "titles": 3,
-   "fetched": 3,
+   "count": 2,
+   "titles": 2,
+   "fetched": 2,
    "dropped": {}
   },
   "biletyna": {
