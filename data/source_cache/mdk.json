@@ -787,58 +787,6 @@
   "status": "active"
  },
  {
-  "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
-  "start": "2026-12-10T13:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
-  "start": "2026-12-10T15:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "HOKUS: KRÓLESTWO MAGII / 2D dubbing",
-  "start": "2026-12-10T17:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/hokus-krolestwo-magii-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "VIOLETTA VILLAS / 2D",
-  "start": "2026-12-10T19:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/violetta-villas-2d/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
   "title": "Czerwone Gitary",
   "start": "2027-03-06T00:00:00",
   "all_day": true,

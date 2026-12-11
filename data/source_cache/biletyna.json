@@ -640,6 +640,22 @@
   "status": "active"
  },
  {
+  "title": "Daria ze Śląska - Halo. Co jest grane? Tour",
+  "start": "2027-03-07T18:00:00+01:00",
+  "end": "2027-03-07T19:30:00+01:00",
+  "all_day": false,
+  "venue": "Klub Muzyczny BOGART",
+  "place": "Gomunice",
+  "category": "scena",
+  "url": "https://biletyna.pl/koncert/Daria-ze-Slaska/Co-jest-grane-Tour?eid=729489",
+  "ticket_url": "https://biletyna.pl/koncert/Daria-ze-Slaska/Co-jest-grane-Tour?eid=729489",
+  "price_text": "129.56 zł",
+  "times": [],
+  "source": "biletyna",
+  "confidence": "high",
+  "status": "active"
+ },
+ {
   "title": "Myslovitz - my35ovitz",
   "start": "2027-03-12T20:00:00+01:00",
   "end": "2027-03-12T22:00:00+01:00",
@@ -649,7 +665,7 @@
   "category": "scena",
   "url": "https://biletyna.pl/koncert/Myslovitz/35-lecie?eid=711649",
   "ticket_url": "https://biletyna.pl/koncert/Myslovitz/35-lecie?eid=711649",
-  "price_text": "159.3 zł",
+  "price_text": "1 zł",
   "times": [],
   "source": "biletyna",
   "confidence": "high",
