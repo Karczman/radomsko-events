@@ -137,19 +137,75 @@ def test_unreachable_robots_txt_means_disallow_rfc9309():
         _fetcher(handler).get("https://a.pl/x")
 
 
-def test_redirect_to_other_domain_respects_its_robots_txt():
+def _redirecting(targets, requested, robots="User-agent: *\nDisallow: /private/"):
+    """a.pl przekierowuje /go na `targets[0]`; każda inna domena serwuje robots.txt i treść."""
     def handler(req):
+        requested.append(str(req.url))
         if req.url.host == "a.pl":
             if req.url.path == "/robots.txt":
                 return httpx.Response(404)
-            return httpx.Response(302, headers={"location": "https://b.pl/private/x"})
+            if req.url.path == "/go":
+                return httpx.Response(302, headers={"location": targets[0]})
+            return httpx.Response(200, text="a-ok")
         if req.url.path == "/robots.txt":
-            rules = "User-agent: *\nDisallow: /private/"
-            return httpx.Response(200, text=rules, headers={"content-type": "text/plain"})
-        return httpx.Response(200, text="secret")
-    with pytest.raises(RobotsDisallowed):
-        _fetcher(handler).get("https://a.pl/go")
+            return httpx.Response(200, text=robots, headers={"content-type": "text/plain"})
+        return httpx.Response(200, text="treść " + req.url.path)
+    return handler
 
+
+def test_redirect_to_other_domain_checks_its_robots_txt_before_fetching():
+    """Regresja (audyt N1): robots.txt celu przekierowania był sprawdzany dopiero po pobraniu strony."""
+    requested = []
+    with pytest.raises(RobotsDisallowed):
+        _fetcher(_redirecting(["https://b.pl/private/x"], requested)).get("https://a.pl/go")
+    assert "https://b.pl/private/x" not in requested and "https://b.pl/robots.txt" in requested
+
+
+@pytest.mark.parametrize("target", [
+    "http://b.pl/x",                                  # obniżenie do http
+    "https://169.254.169.254/latest/meta-data/",      # metadane chmury
+    "http://169.254.169.254/latest/meta-data/",
+    "https://127.0.0.1/admin", "https://[::1]/", "https://10.0.0.5/", "https://192.168.1.1/",
+    "https://localhost/", "https://metadata.google.internal/",
+])
+def test_redirect_to_unsafe_target_is_refused_without_fetching(target):
+    """Regresja (audyt C4): przekierowania prowadziły na http:// i adresy link-local."""
+    from sources.base import UnsafeURL
+    requested = []
+    with pytest.raises(UnsafeURL):
+        _fetcher(_redirecting([target], requested)).get("https://a.pl/go")
+    assert requested == ["https://a.pl/robots.txt", "https://a.pl/go"]
+
+
+def test_safe_redirects_work_relative_and_cross_domain():
+    requested = []
+    f = _fetcher(_redirecting(["/inna-strona"], requested))
+    assert f.get("https://a.pl/go").text == "a-ok"
+    assert _fetcher(_redirecting(["https://b.pl/publiczna"], [])).get("https://a.pl/go").text == "treść /publiczna"
+
+
+def test_redirect_loop_is_cut():
+    from sources.base import UnsafeURL
+
+    def loop(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404)
+        return httpx.Response(302, headers={"location": "/znowu"})
+    with pytest.raises(UnsafeURL, match="przekierowań"):
+        _fetcher(loop).get("https://a.pl/start")
+
+
+def test_robots_txt_redirects_are_followed_like_rfc9309_says():
+    def handler(req):
+        if req.url.host == "a.pl" and req.url.path == "/robots.txt":
+            return httpx.Response(301, headers={"location": "https://www.a.pl/robots.txt"})
+        if req.url.host == "www.a.pl" and req.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nDisallow: /tajne/", headers={"content-type": "text/plain"})
+        return httpx.Response(200, text="ok")
+    f = _fetcher(handler)
+    assert f.get("https://a.pl/jawne").text == "ok"
+    with pytest.raises(RobotsDisallowed):
+        f.get("https://a.pl/tajne/x")
 
 def test_frontend_never_uses_html_sinks_and_validates_links():
     js = (WEB / "app.js").read_text("utf-8")
@@ -170,8 +226,11 @@ def test_workflows_are_pinned_and_least_privilege():
         text = f.read_text("utf-8")
         for ref in re.findall(r"uses:\s*([^\s#]+)", text):
             assert re.search(r"@[0-9a-f]{40}$", ref), f"{f.name}: {ref} nie jest przypięte do SHA"
-        # Konteksty, które kontroluje osoba z zewnątrz (tytuł/treść PR, commit, nazwa gałęzi) = wstrzyknięcie.
-        assert not re.search(r"\$\{\{\s*github\.(event\.|head_ref)", text), f"{f.name}: niezaufany kontekst"
+        # W skryptach `run` żadnych wyrażeń ${{ }}: dane trafiają przez `env` (brak wstrzyknięcia poleceń).
+        import yaml
+        for job in (yaml.safe_load(text).get("jobs") or {}).values():
+            for step in job.get("steps", []):
+                assert "${{" not in step.get("run", ""), f"{f.name}: wyrażenie w skrypcie run: {step['run'][:80]}"
         assert "pull_request_target" not in text
         assert "--require-hashes" in text or "pip install" not in text
     daily = (wf / "daily.yml").read_text("utf-8")
@@ -200,10 +259,42 @@ def test_page_makes_no_third_party_requests():
     html = (WEB / "index.html").read_text("utf-8")
     css = (WEB / "style.css").read_text("utf-8")
     # Zasoby pobierane automatycznie (<link>, <script>, <img>…), a nie zwykłe linki <a> klikane przez użytkownika
-    assert not re.search(r'<link[^>]+href="https?://|\ssrc="https?://', html), "zewnętrzny zasób w index.html"
+    loading = r'<link(?=[^>]*rel="(?:stylesheet|preload|icon|manifest|modulepreload|prefetch|preconnect|dns-prefetch)")'
+    assert not re.search(loading + r'[^>]*href="https?://|\ssrc="https?://', html), "zewnętrzny zasób w index.html"
     assert not re.search(r"url\((?:['\"])?https?://|@import", css), "zewnętrzny zasób w style.css"
     for font in re.findall(r"url\(([^)]+\.woff2)\)", css):
         assert (WEB / font).read_bytes()[:4] == b"wOF2", font
     csp = re.search(r'Content-Security-Policy" content="([^"]+)"', html).group(1)
     assert "googleapis" not in csp and "gstatic" not in csp and "font-src 'self'" in csp
     assert (WEB / "OFL-bricolage-grotesque.txt").exists()  # licencja OFL wymaga dołączenia jej do czcionki
+
+
+def test_deeply_nested_or_malformed_jsonld_does_not_escape_the_parser():
+    """Regresja (audyt 2026-12-07, C3): 50 000 poziomów zagnieżdżenia → RecursionError poza izolacją."""
+    from sources.jsonld import parse_jsonld_events, parse_jsonld_html
+    deep = '<script type="application/ld+json">' + "[" * 50000 + "]" * 50000 + "</script>"
+    valid = ('<script type="application/ld+json">'
+             '{"@type":"Event","name":"Dobre","startDate":"2026-11-01T18:00:00"}</script>')
+    assert [e.title for e in parse_jsonld_html(deep + valid, "x")] == ["Dobre"]
+    nested = {"@graph": [{"a": {"b": {"c": {"@type": "Event", "name": "Głęboko", "startDate": "2026-11-01T18:00"}}}}]}
+    assert [e.title for e in parse_jsonld_events([nested], "x")] == ["Głęboko"]
+    very_deep: dict = {"@type": "Event", "name": "Za głęboko", "startDate": "2026-11-01T18:00"}
+    for _ in range(100):
+        very_deep = {"x": very_deep}
+    weird = [{"@type": [1, None]}, {"@type": {"a": 1}}, very_deep]
+    assert parse_jsonld_events(weird, "x") == []
+
+
+def test_one_poisoned_listing_url_does_not_drop_the_others():
+    from sources.listing import JsonLdListingSource
+
+    class Fake:
+        def get(self, url, **kw):
+            if "zle" in url:
+                raise RuntimeError("503")
+            return type("R", (), {"text": '<script type="application/ld+json">{"@type":"Event","name":"A",'
+                                          '"startDate":"2026-11-01T18:00:00"}</script>'})()
+    src = JsonLdListingSource("biletyna", ["https://a.pl/zle", "https://a.pl/ok"])
+    assert [e.title for e in src.fetch(Fake())] == ["A"]
+    with pytest.raises(RuntimeError):
+        JsonLdListingSource("biletyna", ["https://a.pl/zle"]).fetch(Fake())  # wszystkie zawiodły: błąd dalej

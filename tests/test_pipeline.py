@@ -54,6 +54,20 @@ def test_apply_seen_marks_only_new_ids_after_first_run(geo):
     assert new == [other.id]
 
 
+def test_second_run_on_the_same_day_keeps_the_new_list(geo):
+    """Regresja (audyt QA-S2): drugi przebieg tego samego dnia czyścił listę „Nowe”."""
+    old, _ = to_event(raw(title="Stare"), geo, TODAY)
+    fresh, _ = to_event(raw(title="Świeże"), geo, TODAY)
+    events, new1 = apply_seen([old.model_copy(), fresh.model_copy()], {old.id: "2026-10-01"}, TODAY)
+    seen_after_first = {e.id: e.first_seen for e in events}
+    _, new2 = apply_seen([old.model_copy(), fresh.model_copy()], seen_after_first, TODAY)
+    assert new1 == new2 == [fresh.id]
+    _, next_day = apply_seen([old.model_copy(), fresh.model_copy()], seen_after_first, date(2026, 10, 8))
+    assert next_day == []  # następnego dnia już nie jest „nowe”
+    all_today = {old.id: TODAY.isoformat()}
+    assert apply_seen([old.model_copy(), fresh.model_copy()], all_today, TODAY)[1] == []  # pierwszy dzień
+
+
 def test_events_json_matches_schema(geo, tmp_path):
     ev, _ = to_event(raw(ticket_url="https://x.pl/t", times=["18:00"]), geo, TODAY)
     payload = {"generated": "2026-10-07T05:00:00+02:00", "events": [ev.model_dump(mode="json", exclude_none=True)]}

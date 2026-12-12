@@ -1,0 +1,36 @@
+name: dependabot-automerge
+
+# Scala PR Dependabota po zielonym CI (testy, pip check, pip-audit). Uruchamiany przez `workflow_run`,
+# więc działa na kodzie z `main`, nigdy nie pobiera kodu z PR, a scala dokładnie przetestowany commit
+# (--match-head-commit). Dlaczego: poprawka certifi czekała na scalenie ponad miesiąc (audyt 2026-12-07).
+on:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  merge:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.actor.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Scal przetestowany PR Dependabota
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          pr=$(gh api "repos/$REPO/commits/$HEAD_SHA/pulls" \
+            --jq '[.[] | select(.user.login == "dependabot[bot]" and .state == "open")][0].number')
+          if [ -z "$pr" ] || [ "$pr" = "null" ]; then
+            echo "Brak otwartego PR Dependabota dla $HEAD_SHA, nic do zrobienia."
+            exit 0
+          fi
+          gh pr merge "$pr" --repo "$REPO" --merge --match-head-commit "$HEAD_SHA"
