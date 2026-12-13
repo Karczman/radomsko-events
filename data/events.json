@@ -1,64 +1,6 @@
 {
- "generated": "2026-12-12T09:27:09+01:00",
+ "generated": "2026-12-13T07:38:08+01:00",
  "events": [
-  {
-   "id": "08ab2f55e506edb8",
-   "title": "TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW / 2D dubbing",
-   "start": "2026-12-12T10:00:00+01:00",
-   "end": "2026-12-17T13:30:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/tajemnica-spiewajacych-ptakow-2d-dubbing/",
-   "times": [
-    "10:00",
-    "13:30",
-    "15:45"
-   ],
-   "dates": [
-    "2026-12-12",
-    "2026-12-14",
-    "2026-12-17"
-   ],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-12",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "d43a1a69fe3fcd78",
-   "title": "Zespół oJ TaM",
-   "start": "2026-12-12T20:00:00+01:00",
-   "end": "2026-12-12T21:30:00+01:00",
-   "all_day": false,
-   "venue": "Bourbon Street Pub",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "scena",
-   "url": "https://biletyna.pl/koncert/Zespol-oJ-TaM?eid=727700",
-   "ticket_url": "https://biletyna.pl/koncert/Zespol-oJ-TaM?eid=727700",
-   "price_text": "30 zł",
-   "times": [],
-   "dates": [],
-   "source": "biletyna",
-   "sources": [
-    "biletyna"
-   ],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-12",
-   "status": "active",
-   "confidence": "high"
-  },
   {
    "id": "ccd5f7904a5c6921",
    "title": "WYKŁAD „ZWYCZAJE I OBRZĘDY BOŻONARODZENIOWE NA WSI RADOMSZCZAŃSKIEJ”",
@@ -78,7 +20,7 @@
     "muzeum"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "low"
   },
@@ -111,7 +53,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -142,7 +84,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -172,7 +114,37 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "08ab2f55e506edb8",
+   "title": "TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW / 2D dubbing",
+   "start": "2026-12-14T15:45:00+01:00",
+   "end": "2026-12-17T13:30:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "kino",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/tajemnica-spiewajacych-ptakow-2d-dubbing/",
+   "times": [
+    "13:30",
+    "15:45"
+   ],
+   "dates": [
+    "2026-12-14",
+    "2026-12-17"
+   ],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -197,7 +169,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -224,7 +196,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -269,7 +241,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -311,7 +283,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -336,7 +308,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -367,7 +339,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -397,7 +369,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -421,7 +393,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -447,7 +419,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -471,7 +443,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -497,7 +469,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -524,7 +496,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -548,7 +520,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -575,7 +547,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -602,7 +574,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -628,7 +600,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -654,7 +626,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -678,7 +650,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -705,7 +677,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -732,7 +704,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -758,7 +730,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -784,7 +756,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -810,7 +782,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -836,7 +808,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -862,7 +834,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -888,7 +860,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -915,7 +887,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -941,7 +913,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -967,7 +939,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -994,7 +966,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1021,7 +993,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1047,7 +1019,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1073,7 +1045,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1099,7 +1071,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1125,7 +1097,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1151,7 +1123,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1177,7 +1149,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1200,7 +1172,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1223,7 +1195,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   },
@@ -1250,7 +1222,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "status": "active",
    "confidence": "high"
   }
