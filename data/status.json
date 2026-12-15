@@ -9,9 +9,9 @@
   },
   "mdk": {
    "ok": true,
-   "count": 64,
-   "titles": 25,
-   "fetched": 64,
+   "count": 59,
+   "titles": 24,
+   "fetched": 59,
    "dropped": {}
   },
   "radomsko_pl": {
@@ -30,9 +30,9 @@
   },
   "mbp": {
    "ok": true,
-   "count": 0,
-   "titles": 0,
-   "fetched": 0,
+   "count": 1,
+   "titles": 1,
+   "fetched": 1,
    "dropped": {}
   },
   "kamiensk": {
@@ -64,6 +64,8 @@
    "dropped": {}
   }
  },
- "new": [],
+ "new": [
+  "7ba62395c8bb6a3a"
+ ],
  "to_complete": []
 }
