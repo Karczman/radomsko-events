@@ -9,12 +9,10 @@
   },
   "mdk": {
    "ok": true,
-   "count": 55,
-   "titles": 21,
+   "count": 56,
+   "titles": 22,
    "fetched": 56,
-   "dropped": {
-    "past": 1
-   }
+   "dropped": {}
   },
   "radomsko_pl": {
    "ok": true,
@@ -24,14 +22,11 @@
    "dropped": {}
   },
   "muzeum": {
-   "ok": false,
-   "error": "ReadTimeout: The read operation timed out",
-   "first_failure": "2026-12-17",
-   "stale": true,
-   "stale_reason": "błąd pobierania",
-   "stale_since": "2026-12-17",
+   "ok": true,
    "count": 0,
-   "titles": 0
+   "titles": 0,
+   "fetched": 0,
+   "dropped": {}
   },
   "mbp": {
    "ok": true,
@@ -69,6 +64,8 @@
    "dropped": {}
   }
  },
- "new": [],
+ "new": [
+  "46bfce0bd4eb52f9"
+ ],
  "to_complete": []
 }

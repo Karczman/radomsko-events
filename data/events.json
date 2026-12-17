@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:15:14+01:00",
+ "generated": "2026-12-17T21:47:18+01:00",
  "events": [
   {
    "id": "08ab2f55e506edb8",
@@ -213,6 +213,29 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
+   "last_seen": "2026-12-17",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "46bfce0bd4eb52f9",
+   "title": "DZIADEK DO ORZECHÓW",
+   "start": "2026-12-27T12:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "scena",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/27-12-26-r-dziadek-do-orzechow/",
+   "times": [],
+   "dates": [],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
    "status": "active",
    "confidence": "high"
@@ -674,7 +697,7 @@
    "category": "okolice",
    "url": "https://biletyna.pl/koncert/Norman-Beaker-Trio-Bogart?eid=724750",
    "ticket_url": "https://biletyna.pl/koncert/Norman-Beaker-Trio-Bogart?eid=724750",
-   "price_text": "55.1 zł",
+   "price_text": "76.34 zł",
    "times": [],
    "dates": [],
    "source": "biletyna",
