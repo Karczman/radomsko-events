@@ -1,5 +1,18 @@
 [
  {
+  "title": "TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW / 2D dubbing",
+  "start": "2026-12-28T10:00:00",
+  "all_day": false,
+  "venue": "MDK Radomsko",
+  "place": "Radomsko",
+  "category": "kino",
+  "url": "https://mdkradomsko.pl/skrót-wydarzenia/tajemnica-spiewajacych-ptakow-2d-dubbing/",
+  "times": [],
+  "source": "mdk",
+  "confidence": "high",
+  "status": "active"
+ },
+ {
   "title": "KONCERT RADOMNSZCZAŃSKIEJ ORKIESTRY KARNAWAŁOWEJ – P.GŁADKI",
   "start": "2027-01-03T19:30:00",
   "all_day": false,
@@ -333,19 +346,6 @@
  },
  {
   "title": "AVENGERS: DOOMSDAY / 2D dubbing",
-  "start": "2026-12-17T17:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "AVENGERS: DOOMSDAY / 2D dubbing",
   "start": "2026-12-19T14:00:00",
   "all_day": false,
   "venue": "MDK Radomsko",
@@ -573,32 +573,6 @@
   "place": "Radomsko",
   "category": "kino",
   "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW / 2D dubbing",
-  "start": "2026-12-17T13:30:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/tajemnica-spiewajacych-ptakow-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "PRZEPIS NA ŚWIĘTA / 2D",
-  "start": "2026-12-17T20:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/przepis-na-swieta-2d/",
   "times": [],
   "source": "mdk",
   "confidence": "high",

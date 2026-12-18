@@ -1,101 +1,6 @@
 {
- "generated": "2026-12-17T21:47:18+01:00",
+ "generated": "2026-12-18T21:48:55+01:00",
  "events": [
-  {
-   "id": "08ab2f55e506edb8",
-   "title": "TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW / 2D dubbing",
-   "start": "2026-12-17T13:30:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/tajemnica-spiewajacych-ptakow-2d-dubbing/",
-   "times": [
-    "13:30"
-   ],
-   "dates": [],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "ebb2ade82caa832f",
-   "title": "AVENGERS: DOOMSDAY / 2D dubbing",
-   "start": "2026-12-17T17:00:00+01:00",
-   "end": "2027-01-02T12:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-dubbing/",
-   "times": [
-    "12:00",
-    "13:00",
-    "14:00",
-    "15:00",
-    "17:00",
-    "18:00",
-    "20:00"
-   ],
-   "dates": [
-    "2026-12-17",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02"
-   ],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "64ca5b706688e7e8",
-   "title": "PRZEPIS NA ŚWIĘTA / 2D",
-   "start": "2026-12-17T20:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/przepis-na-swieta-2d/",
-   "times": [
-    "20:00"
-   ],
-   "dates": [],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
-   "status": "active",
-   "confidence": "high"
-  },
   {
    "id": "350cd53596e01c46",
    "title": "AVENGERS: DOOMSDAY / 2D napisy",
@@ -134,7 +39,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -157,9 +62,53 @@
     "mbp"
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "low"
+  },
+  {
+   "id": "ebb2ade82caa832f",
+   "title": "AVENGERS: DOOMSDAY / 2D dubbing",
+   "start": "2026-12-19T14:00:00+01:00",
+   "end": "2027-01-02T12:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "kino",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-dubbing/",
+   "times": [
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "17:00",
+    "18:00",
+    "20:00"
+   ],
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-02"
+   ],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-18",
+   "status": "active",
+   "confidence": "high"
   },
   {
    "id": "052740cc5679ae5e",
@@ -182,7 +131,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -213,7 +162,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -236,7 +185,7 @@
     "mdk"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -266,7 +215,32 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "08ab2f55e506edb8",
+   "title": "TAJEMNICA ŚPIEWAJĄCYCH PTAKÓW / 2D dubbing",
+   "start": "2026-12-28T10:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "kino",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/tajemnica-spiewajacych-ptakow-2d-dubbing/",
+   "times": [
+    "10:00"
+   ],
+   "dates": [],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -290,7 +264,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -316,7 +290,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -340,7 +314,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -366,7 +340,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -393,7 +367,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -417,7 +391,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -444,7 +418,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -471,7 +445,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -497,7 +471,33 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "d99ae502f17f5a30",
+   "title": "Waglewski Fisz Emade",
+   "start": "2027-02-06T20:00:00+01:00",
+   "end": "2027-02-06T21:30:00+01:00",
+   "all_day": false,
+   "venue": "Klub Muzyczny BOGART",
+   "place": "Gomunice",
+   "lat": 51.16667,
+   "lon": 19.48333,
+   "distance_km": 11.4,
+   "category": "okolice",
+   "url": "https://biletyna.pl/koncert/Waglewski-Fisz-Emade?eid=733483",
+   "ticket_url": "https://biletyna.pl/koncert/Waglewski-Fisz-Emade?eid=733483",
+   "price_text": "107.14 zł",
+   "times": [],
+   "dates": [],
+   "source": "biletyna",
+   "sources": [
+    "biletyna"
+   ],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -523,7 +523,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -547,7 +547,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -574,7 +574,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -601,7 +601,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -627,7 +627,33 @@
     "biletyna"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "dee4febc86cd5866",
+   "title": "Igor Kwiatkowski - Introwertyk",
+   "start": "2027-02-14T17:00:00+01:00",
+   "end": "2027-02-14T18:40:00+01:00",
+   "all_day": false,
+   "venue": "Miejski Dom Kultury",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "scena",
+   "url": "https://biletyna.pl/kabaret/Igor-Kwiatkowski/Introwertyk?eid=733461",
+   "ticket_url": "https://biletyna.pl/kabaret/Igor-Kwiatkowski/Introwertyk?eid=733461",
+   "price_text": "99 zł",
+   "times": [],
+   "dates": [],
+   "source": "biletyna",
+   "sources": [
+    "biletyna"
+   ],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -653,7 +679,33 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "8c9a21f8bdf82735",
+   "title": "Wojtek Cugowski",
+   "start": "2027-02-20T20:00:00+01:00",
+   "end": "2027-02-20T21:30:00+01:00",
+   "all_day": false,
+   "venue": "Klub Muzyczny BOGART",
+   "place": "Gomunice",
+   "lat": 51.16667,
+   "lon": 19.48333,
+   "distance_km": 11.4,
+   "category": "okolice",
+   "url": "https://biletyna.pl/koncert/Wojtek-Cugowski?eid=733484",
+   "ticket_url": "https://biletyna.pl/koncert/Wojtek-Cugowski?eid=733484",
+   "price_text": "97.58 zł",
+   "times": [],
+   "dates": [],
+   "source": "biletyna",
+   "sources": [
+    "biletyna"
+   ],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -679,7 +731,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -705,7 +757,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -731,7 +783,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -757,7 +809,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -784,7 +836,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -810,7 +862,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -836,7 +888,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -863,7 +915,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -890,7 +942,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -916,7 +968,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -942,7 +994,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -968,7 +1020,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -986,7 +1038,7 @@
    "category": "scena",
    "url": "https://biletyna.pl/koncert/Tre-Voci/White-Nights?eid=716853",
    "ticket_url": "https://biletyna.pl/koncert/Tre-Voci/White-Nights?eid=716853",
-   "price_text": "179 zł",
+   "price_text": "189 zł",
    "times": [],
    "dates": [],
    "source": "biletyna",
@@ -994,7 +1046,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -1012,7 +1064,7 @@
    "category": "scena",
    "url": "https://biletyna.pl/koncert/Tre-Voci/White-Nights?eid=716854",
    "ticket_url": "https://biletyna.pl/koncert/Tre-Voci/White-Nights?eid=716854",
-   "price_text": "179 zł",
+   "price_text": "189 zł",
    "times": [],
    "dates": [],
    "source": "biletyna",
@@ -1020,7 +1072,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -1046,7 +1098,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -1069,7 +1121,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -1092,7 +1144,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   },
@@ -1119,7 +1171,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "status": "active",
    "confidence": "high"
   }

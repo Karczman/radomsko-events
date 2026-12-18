@@ -9,9 +9,9 @@
   },
   "mdk": {
    "ok": true,
-   "count": 56,
-   "titles": 22,
-   "fetched": 56,
+   "count": 54,
+   "titles": 21,
+   "fetched": 54,
    "dropped": {}
   },
   "radomsko_pl": {
@@ -51,9 +51,9 @@
   },
   "biletyna": {
    "ok": true,
-   "count": 41,
-   "titles": 24,
-   "fetched": 41,
+   "count": 45,
+   "titles": 27,
+   "fetched": 45,
    "dropped": {}
   },
   "ebilet": {
@@ -65,7 +65,9 @@
   }
  },
  "new": [
-  "46bfce0bd4eb52f9"
+  "d99ae502f17f5a30",
+  "dee4febc86cd5866",
+  "8c9a21f8bdf82735"
  ],
  "to_complete": []
 }
