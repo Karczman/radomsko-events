@@ -60,13 +60,21 @@ function chips() {
   }));
 }
 
+// Polska liczba mnoga: 1 wydarzenie, 2–4 wydarzenia (poza 12–14), 5+ wydarzeń
+const plural = (n) => (n === 1 ? "wydarzenie" : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? "wydarzenia" : "wydarzeń");
+let LOAD_FAILED = false;
+
 function next() {
   const lim = new Date(now); lim.setDate(lim.getDate() + 7);
   const L = iso(lim), v = vis().filter((e) => lastDay(e) >= today && e.status !== "cancelled");
   const t = v.filter((e) => onDay(e, today)), w = v.filter((e) => dayOf(e.start) <= L);
   const box = $("next"); box.replaceChildren();
+  if (LOAD_FAILED) {  // brak danych to nie „brak wydarzeń” (audyt QA-Q6)
+    box.append(el("b", { text: "Brak danych" }), el("div", { text: "Nie udało się wczytać kalendarza. Spróbuj odświeżyć stronę." }));
+    return;
+  }
   if (t.length) {
-    box.append(el("b", { text: `Dziś: ${t.length} ${t.length === 1 ? "wydarzenie" : "wydarzenia"}` }),
+    box.append(el("b", { text: `Dziś: ${t.length} ${plural(t.length)}` }),
       el("div", { text: t.map((e) => `${timeOf(e) ? timeOf(e) + " " : ""}${e.title}`).join("; ") }));
   } else {
     const f = v[0];
@@ -145,7 +153,6 @@ const SRC = {
   kamiensk: "Gmina Kamieńsk", przedborz: "MDK Przedbórz", biletyna: "biletyna.pl", ebilet: "ebilet.pl", manual: "Wpisy ręczne",
 };
 
-const plural = (n) => (n === 1 ? "wydarzenie" : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? "wydarzenia" : "wydarzeń");
 
 function sourceLine(name, s) {
   const label = SRC[name] || name;
@@ -199,6 +206,7 @@ async function main() {
     const data = await (await fetch("events.json", { cache: "no-cache" })).json();
     generated = data.generated; E = data.events;
   } catch {
+    LOAD_FAILED = true;
     $("list").replaceChildren(el("p", { class: "empty", text: "Nie udało się wczytać wydarzeń. Odśwież stronę." }));
   }
   try {

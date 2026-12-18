@@ -55,3 +55,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .about summary{cursor:pointer;font-weight:600;color:var(--ink)}
 .about h2{font-size:15px;color:var(--ink);margin:16px 0 6px}
 .about p,.about li{line-height:1.5}.about ul{padding-left:18px}.about a{color:var(--ink)}
+/* Długie ciągi bez spacji (np. adresy w tytułach) zawijają się zamiast rozpychać stronę na telefonie (audyt QA-Q1) */
+.next div,.ev h3,.ev p,#lt{overflow-wrap:anywhere}
