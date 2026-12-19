@@ -9,9 +9,9 @@
   },
   "mdk": {
    "ok": true,
-   "count": 54,
+   "count": 53,
    "titles": 21,
-   "fetched": 54,
+   "fetched": 53,
    "dropped": {}
   },
   "radomsko_pl": {
@@ -64,10 +64,6 @@
    "dropped": {}
   }
  },
- "new": [
-  "d99ae502f17f5a30",
-  "dee4febc86cd5866",
-  "8c9a21f8bdf82735"
- ],
+ "new": [],
  "to_complete": []
 }
