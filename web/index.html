@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://karczman.github.io/radomsko-events/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Radomsko: co się dzieje">
+<meta property="og:description" content="Kalendarz wydarzeń w Radomsku i do 30 km od miasta, aktualizowany codziennie.">
+<meta property="og:url" content="https://karczman.github.io/radomsko-events/">
 <title>Radomsko – wydarzenia w jednym miejscu</title>
 <meta name="description" content="Kalendarz wydarzeń w Radomsku i do 30 km od miasta, aktualizowany codziennie.">
 <link rel="preload" href="bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,6 +26,7 @@
 <p class="sub" id="sub">Scena, kino, biblioteka i wydarzenia do 30 km od Radomska.</p>
 <p class="sub" id="subs"></p>
 <div class="next" id="next" aria-live="polite"></div>
+<div id="err" class="err" role="alert" hidden></div>
 <div class="chips" id="chips"></div>
 <section class="cal" aria-label="Kalendarz">
 <div class="ch"><button id="pv" aria-label="Poprzedni miesiąc">‹</button><b id="mt"></b><button id="nx" aria-label="Następny miesiąc">›</button></div>

@@ -1,4 +1,7 @@
-# Aktualizacje zależności przez PR (CI musi przejść przed scaleniem; brak automatycznego scalania).
+# Aktualizacje zależności przez PR. Po zielonym CI (testy, pip check, pip-audit) PR scala workflow
+# `dependabot-automerge`, z wyjątkiem dużych wersji (major), które czekają na przegląd człowieka.
+# Celowo BEZ `ignore` dla wersji major: według dokumentacji GitHuba `ignore` obowiązuje też aktualizacje
+# bezpieczeństwa, więc zablokowałby poprawkę podatności wymagającą nowej wersji major.
 # Akcje są przypięte do SHA, więc bez Dependabota nie dostawałyby poprawek bezpieczeństwa.
 version: 2
 updates:

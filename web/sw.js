@@ -6,7 +6,11 @@ const STATIC = ["./", "index.html", "app.js", "style.css", "manifest.json", "ico
 const DATA = /(?:events\.json|status\.json|events\.ics)$/;
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(STATIC)).then(() => self.skipWaiting()));
+  // cache: "reload" = z pominięciem pamięci HTTP przeglądarki. Bez tego nowa wersja service workera mogła
+  // zapisać stare app.js/index.html (GitHub Pages: max-age=600) i trzymać je aż do następnej zmiany kodu.
+  e.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(STATIC.map((url) => new Request(url, { cache: "reload" }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {

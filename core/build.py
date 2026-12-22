@@ -91,15 +91,16 @@ def load_seen(path: Path) -> dict[str, str]:
 
 
 def apply_seen(events: list[Event], seen: dict[str, str], today: date) -> tuple[list[Event], list[str]]:
-    """first_seen z seen_ids.json; „nowe” = id, którego nie było w poprzednim przebiegu."""
-    new_ids = []
+    """first_seen z seen_ids.json; „nowe” = pierwszy raz widziane dzisiaj (dzień przebiegu).
+
+    Liczone względem dnia, a nie poprzedniego przebiegu: ponowny przebieg tego samego dnia (ręczny albo
+    zapasowy po nieudanym powiadomieniu) nie czyści listy (audyt 2026-12-07, QA-S2). Pierwszy dzień
+    projektu (pusty seen albo wszystko widziane dziś) nie ogłasza wszystkiego jako nowe."""
+    stamp = today.isoformat()
+    first_day = not seen or all(v == stamp for v in seen.values())
     for e in events:
-        if e.id in seen:
-            e.first_seen = seen[e.id]
-        else:
-            e.first_seen = today.isoformat()
-            if seen:  # pierwszy przebieg (pusty seen) nie ogłasza wszystkiego jako nowe
-                new_ids.append(e.id)
+        e.first_seen = seen.get(e.id, stamp)
+    new_ids = [] if first_day else [e.id for e in events if e.first_seen == stamp]
     return events, new_ids
 
 

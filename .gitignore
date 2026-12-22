@@ -6,3 +6,6 @@ __pycache__/
 *.egg-info/
 public/
 .claude/
+
+# Raporty z audytu (mogą opisywać słabe punkty; repo jest publiczne)
+audit/

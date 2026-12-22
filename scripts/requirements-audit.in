@@ -1,0 +1,2 @@
+# Narzędzie do skanu podatności w CI (osobne środowisko, nie zależność aplikacji)
+pip-audit
