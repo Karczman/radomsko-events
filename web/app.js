@@ -192,29 +192,100 @@ function subscribeLink() {
   $("subs").replaceChildren(a, " · ", copy);
 }
 
-async function main() {
-  subscribeLink();
-  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+// Start strony krok po kroku: błąd jednego kroku (np. w Safari albo przy starej kopii w pamięci podręcznej)
+// nie może zostawić strony na „Ładowanie…”. Błędy pokazujemy na ekranie z przyciskiem naprawy.
+const STARTUP_ERRORS = [];
+
+function step(name, fn) {
+  try {
+    return fn();
+  } catch (err) {
+    STARTUP_ERRORS.push(`${name}: ${err && err.name ? err.name : "Error"}: ${err && err.message ? err.message : String(err)}`);
+    console.error(`[start] ${name}`, err);
+    return undefined;
   }
-  chips();
-  $("pv").onclick = () => { view.setMonth(view.getMonth() - 1); cal(); };
-  $("nx").onclick = () => { view.setMonth(view.getMonth() + 1); cal(); };
-  $("clr").onclick = () => { sel = null; draw(); };
+}
+
+async function resetSiteCache() {
+  // Usuwa service workera i jego pamięć podręczną (np. zaciętą starą wersję strony), potem odświeża.
+  try {
+    if ("serviceWorker" in navigator && navigator.serviceWorker) {
+      for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+    }
+    if (window.caches) for (const k of await caches.keys()) await caches.delete(k);
+  } finally {
+    location.reload();
+  }
+}
+
+function showStartupErrors() {
+  if (!STARTUP_ERRORS.length) return;
+  let box = document.getElementById("err");
+  if (!box) {  // starsza kopia index.html nie ma tego elementu
+    box = document.createElement("div");
+    box.id = "err";
+    (document.querySelector("main") || document.body).prepend(box);
+  }
+  const button = el("button", { class: "chip", type: "button", text: "Wyczyść pamięć strony i odśwież" });
+  button.onclick = resetSiteCache;
+  box.className = "err";
+  box.setAttribute("role", "alert");
+  box.hidden = false;
+  box.replaceChildren(
+    el("b", { text: "Część strony nie wczytała się poprawnie." }),
+    el("p", { text: "Spróbuj przycisku poniżej. Jeśli problem wraca, zgłoś go z tym opisem: " + STARTUP_ERRORS.join(" | ") }),
+    button,
+  );
+  const list = $("list");
+  if (list && /Ładowanie/.test(list.textContent)) list.replaceChildren();
+}
+
+window.addEventListener("error", (e) => { STARTUP_ERRORS.push(`błąd skryptu: ${e.message}`); showStartupErrors(); });
+window.addEventListener("unhandledrejection", (e) => {
+  STARTUP_ERRORS.push(`błąd asynchroniczny: ${e.reason && e.reason.message ? e.reason.message : String(e.reason)}`);
+  showStartupErrors();
+});
+
+async function main() {
+  step("link subskrypcji", subscribeLink);
+  step("service worker", () => {
+    if ("serviceWorker" in navigator && navigator.serviceWorker && location.protocol.startsWith("http")) {
+      navigator.serviceWorker.register("sw.js").catch((err) => console.warn("[start] rejestracja service workera:", err));
+    }
+  });
+  step("filtry", chips);
+  step("przyciski kalendarza", () => {
+    $("pv").onclick = () => { view.setMonth(view.getMonth() - 1); cal(); };
+    $("nx").onclick = () => { view.setMonth(view.getMonth() + 1); cal(); };
+    $("clr").onclick = () => { sel = null; draw(); };
+  });
   let generated = null;
   try {
-    const data = await (await fetch("events.json", { cache: "no-cache" })).json();
+    const res = await fetch("events.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    if (!data || !Array.isArray(data.events)) throw new Error("nieprawidłowy format events.json");
     generated = data.generated; E = data.events;
-  } catch {
+  } catch (err) {
     LOAD_FAILED = true;
+    console.warn("[start] events.json:", err);
     $("list").replaceChildren(el("p", { class: "empty", text: "Nie udało się wczytać wydarzeń. Odśwież stronę." }));
   }
   try {
-    STATUS = await (await fetch("status.json", { cache: "no-cache" })).json();
+    const res = await fetch("status.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    STATUS = await res.json();
     NEW = new Set(STATUS.new || []);
   } catch { /* status.json jest opcjonalny: bez niego nie ma plakietek „Nowe” i stanu źródeł */ }
-  E.sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
-  if (E.length) draw(); else { cal(); next(); }
-  foot(generated);
+  step("sortowanie", () => E.sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0)));
+  step("kalendarz", cal);
+  if (E.length) step("lista wydarzeń", list);
+  step("podsumowanie dnia", next);
+  step("stopka", () => { foot(generated).catch((err) => console.warn("[start] stopka:", err)); });
+  showStartupErrors();
 }
-main();
+
+main().catch((err) => {
+  STARTUP_ERRORS.push(`start: ${err && err.message ? err.message : String(err)}`);
+  showStartupErrors();
+});
