@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import ipaddress
 import logging
+import socket
 import time
 import urllib.robotparser
 from abc import ABC, abstractmethod
@@ -26,7 +27,17 @@ class UnsafeURL(Exception):
 REDIRECT_CODES = (301, 302, 303, 307, 308)
 
 
-def check_url_is_public_https(url: str) -> None:
+Resolver = Callable[[str, int], list[str]]
+
+
+def system_resolve(host: str, port: int) -> list[str]:
+    """Adresy IP, z którymi faktycznie połączy się klient (getaddrinfo, jak httpx)."""
+    return [info[4][0] for info in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)]
+
+
+def check_url_is_public_https(url: str, resolve: Resolver = system_resolve) -> None:
+    """Tylko HTTPS do publicznych adresów. Sprawdzamy adresy PO rozwiązaniu nazwy: zapisy liczbowe
+    (2852039166, 0xA9FEA9FE, 127.1) i nazwy DNS wskazujące adres prywatny (np. *.nip.io) też odpadają."""
     parts = urlsplit(url)
     host = (parts.hostname or "").lower().rstrip(".")
     if parts.scheme != "https":
@@ -34,11 +45,12 @@ def check_url_is_public_https(url: str) -> None:
     if not host or host == "localhost" or host.endswith((".localhost", ".local", ".internal")):
         raise UnsafeURL(f"host lokalny: {url}")
     try:
-        ip = ipaddress.ip_address(host.strip("[]"))
-    except ValueError:
-        return  # nazwa domenowa
-    if not ip.is_global:
-        raise UnsafeURL(f"adres niepubliczny: {url}")
+        addresses = resolve(host, parts.port or 443)
+    except OSError:
+        return  # nazwa się nie rozwiązuje: połączenie i tak się nie uda (błąd sieci, nie SSRF)
+    for address in addresses:
+        if not ipaddress.ip_address(address.split("%")[0]).is_global:
+            raise UnsafeURL(f"adres niepubliczny: {url} -> {address}")
 
 
 class RobotsDisallowed(Exception):
@@ -57,8 +69,10 @@ class Fetcher:
     MAX_REDIRECTS = 5
 
     def __init__(self, user_agent: str = USER_AGENT, min_interval: float = 1.0,
-                 timeout: float = 15.0, retries: int = 3, client: httpx.Client | None = None):
+                 timeout: float = 15.0, retries: int = 3, client: httpx.Client | None = None,
+                 resolve: Resolver = system_resolve):
         self.user_agent = user_agent
+        self.resolve = resolve
         self.min_interval = min_interval
         self.retries = retries
         self.client = client or httpx.Client(
@@ -78,7 +92,13 @@ class Fetcher:
         if host not in self._robots:
             try:
                 resp = self._read_robots(f"{scheme}://{host}/robots.txt")
-            except (httpx.HTTPError, ResponseTooLarge, UnsafeURL):
+            except UnsafeURL as exc:
+                # robots.txt przekierowuje na http:// lub adres niepubliczny: nie podążamy, traktujemy jak brak
+                # pliku (jak 4xx), zamiast blokować całą domenę na cały przebieg.
+                log.warning("robots.txt %s: niebezpieczne przekierowanie (%s), traktuję jak brak pliku", host, exc)
+                self._robots[host] = None
+                return None
+            except (httpx.HTTPError, ResponseTooLarge):
                 self._robots[host] = _DISALLOW_ALL
                 return _DISALLOW_ALL
             if resp.status_code >= 500 or resp.status_code == 429:
@@ -93,10 +113,10 @@ class Fetcher:
 
     def _read_robots(self, url: str) -> httpx.Response:
         """robots.txt z podążaniem za maks. 5 przekierowaniami (RFC 9309 2.3.1.2), każde sprawdzone jak zwykły
-        adres. Niebezpieczne przekierowanie = UnsafeURL = traktujemy jak niedostępny plik (zakaz)."""
+        adres. Niebezpieczne przekierowanie = UnsafeURL (wywołujący traktuje je jak brak pliku)."""
         current = url
         for _ in range(5 + 1):
-            check_url_is_public_https(current)
+            check_url_is_public_https(current, self.resolve)
             self._wait(urlsplit(current).netloc)
             resp = self._read(current)
             location = resp.headers.get("location")
@@ -133,7 +153,7 @@ class Fetcher:
         i HTTPS, oraz robots.txt jego domeny, a dopiero potem pobieramy stronę."""
         current = url
         for _ in range(self.MAX_REDIRECTS + 1):
-            check_url_is_public_https(current)
+            check_url_is_public_https(current, self.resolve)
             self._check_robots(current)
             resp = self._get_once(current, **kwargs)
             location = resp.headers.get("location")

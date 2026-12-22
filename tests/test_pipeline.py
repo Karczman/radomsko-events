@@ -87,7 +87,8 @@ def test_committed_schema_is_current(tmp_path):
 
 def _fetcher(handler):
     client = httpx.Client(transport=httpx.MockTransport(handler), headers={"User-Agent": "radomsko-events/1.0"})
-    return Fetcher(user_agent="radomsko-events/1.0", min_interval=0, retries=2, client=client)
+    return Fetcher(user_agent="radomsko-events/1.0", min_interval=0, retries=2, client=client,
+                   resolve=lambda host, port: ["93.184.216.34"])
 
 
 def test_fetcher_respects_robots_txt():

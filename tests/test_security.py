@@ -116,9 +116,24 @@ def test_ticket_hosts_are_matched_by_hostname_not_substring():
     assert ticket_urls(html) == ["https://mdkradomsko.bilety24.pl/kup/?id=1"]
 
 
+PRIVATE_DNS = {"169.254.169.254.nip.io": "169.254.169.254", "wewnetrzny.example": "10.0.0.7"}
+
+
+def fake_resolve(host, port):
+    """Jak getaddrinfo, ale bez sieci: zapisy liczbowe rozwiązuje system (AI_NUMERICHOST), nazwy z
+    PRIVATE_DNS wskazują adresy prywatne, reszta to publiczny adres testowy."""
+    import socket
+    if host in PRIVATE_DNS:
+        return [PRIVATE_DNS[host]]
+    try:
+        return [i[4][0] for i in socket.getaddrinfo(host, port, flags=socket.AI_NUMERICHOST)]
+    except socket.gaierror:
+        return ["93.184.216.34"]
+
+
 def _fetcher(handler, **kw):
     client = httpx.Client(transport=httpx.MockTransport(handler), follow_redirects=True)
-    return Fetcher(min_interval=0, retries=1, client=client, **kw)
+    return Fetcher(min_interval=0, retries=1, client=client, resolve=fake_resolve, **kw)
 
 
 def test_oversized_response_is_refused():
@@ -162,6 +177,9 @@ def test_redirect_to_other_domain_checks_its_robots_txt_before_fetching():
 
 
 @pytest.mark.parametrize("target", [
+    "https://2852039166/latest/meta-data/",           # 169.254.169.254 zapisane dziesiętnie (przegląd PR #13)
+    "https://0xA9FEA9FE/", "https://127.1/",          # szesnastkowo i w skrócie
+    "https://169.254.169.254.nip.io/", "https://wewnetrzny.example/",  # nazwy DNS na adres prywatny
     "http://b.pl/x",                                  # obniżenie do http
     "https://169.254.169.254/latest/meta-data/",      # metadane chmury
     "http://169.254.169.254/latest/meta-data/",
@@ -298,3 +316,27 @@ def test_one_poisoned_listing_url_does_not_drop_the_others():
     assert [e.title for e in src.fetch(Fake())] == ["A"]
     with pytest.raises(RuntimeError):
         JsonLdListingSource("biletyna", ["https://a.pl/zle"]).fetch(Fake())  # wszystkie zawiodły: błąd dalej
+
+
+def test_robots_txt_redirect_to_unsafe_target_does_not_block_the_whole_host():
+    """Regresja (przegląd PR #13): przekierowanie robots.txt na http:// blokowało całą domenę."""
+    requested = []
+
+    def handler(req):
+        requested.append(str(req.url))
+        if req.url.path == "/robots.txt":
+            return httpx.Response(302, headers={"location": "http://a.pl/robots.txt"})
+        return httpx.Response(200, text="strona")
+    assert _fetcher(handler).get("https://a.pl/kalendarz").text == "strona"
+    assert "http://a.pl/robots.txt" not in requested  # niebezpiecznego przekierowania nie pobieramy
+
+
+def test_public_https_check_uses_resolved_addresses():
+    from sources.base import UnsafeURL, check_url_is_public_https
+    check_url_is_public_https("https://mdkradomsko.pl/x", fake_resolve)  # publiczny: bez wyjątku
+    with pytest.raises(UnsafeURL, match="10.0.0.7"):
+        check_url_is_public_https("https://wewnetrzny.example/", fake_resolve)
+
+    def dns_down(host, port):
+        raise OSError("brak DNS")
+    check_url_is_public_https("https://nieistnieje.example/", dns_down)  # brak DNS to błąd sieci, nie SSRF
