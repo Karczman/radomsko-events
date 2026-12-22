@@ -64,3 +64,19 @@ def test_polish_plural_rule_matches_expectations():
     assert [plural(n) for n in (0, 1, 2, 4, 5, 7, 12, 14, 22, 25)] == [
         "wydarzeń", "wydarzenie", "wydarzenia", "wydarzenia", "wydarzeń", "wydarzeń", "wydarzeń", "wydarzeń",
         "wydarzenia", "wydarzeń"]
+
+
+def test_dom_insertions_never_get_raw_strings():
+    """Rozszerzenia Safari podmieniające append/replaceChildren wywracały się na zwykłym tekście
+    (iPhone 22.12.2026: filtry i kalendarz). Tekst przechodzi przez node() albo atrybut `text` w el()."""
+    js = (WEB / "app.js").read_text("utf-8")
+    assert "n.append(node(c))" in js
+    for m in re.finditer(r"\.(?:append|replaceChildren|prepend)\(", js):
+        depth, i, top = 1, m.end(), []
+        while depth:  # tylko argumenty najwyższego poziomu (bez treści zagnieżdżonych wywołań)
+            ch = js[i]
+            depth += {"(": 1, ")": -1}.get(ch, 0)
+            top.append(ch if depth == 1 or (depth == 2 and ch == "(") else "")
+            i += 1
+        args = "".join(top)
+        assert not re.search(r'(^|,)\s*[`"\']', args), f"surowy tekst w wywołaniu: {js[m.start():i]}"

@@ -20,12 +20,15 @@ const dayOf = (s) => s.slice(0, 10);
 const timeOf = (e) => (e.all_day ? "" : e.start.slice(11, 16));
 const lastDay = (e) => dayOf(e.end || e.start);
 
+// Tekst zawsze jako węzeł tekstowy: rozszerzenia Safari podmieniające `append` zakładają, że dostają elementy
+// (iPhone 22.12.2026: „undefined is not an object (evaluating 'element.nodeName.toLowerCase')”).
+const node = (c) => (typeof c === "string" ? document.createTextNode(c) : c);
 function el(tag, attrs, ...kids) {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs || {})) {
     if (k === "class") n.className = v; else if (k === "text") n.textContent = v; else n.setAttribute(k, v);
   }
-  kids.flat().forEach((c) => n.append(c));
+  kids.flat().forEach((c) => n.append(node(c)));
   return n;
 }
 // Druga linia obrony (pierwsza: walidacja w Pythonie): link z danych tylko http(s), inaczej go nie pokazujemy.
@@ -168,7 +171,7 @@ let NEW = new Set(), STATUS = null;
 async function foot(generated) {
   const f = $("foot"); f.replaceChildren();
   const when = generated ? new Date(generated).toLocaleString("pl-PL", { dateStyle: "long", timeStyle: "short" }) : "brak danych";
-  f.append(`Ostatnia aktualizacja: ${when}. Przed wyjściem sprawdź stronę organizatora. `);
+  f.append(node(`Ostatnia aktualizacja: ${when}. Przed wyjściem sprawdź stronę organizatora. `));
   f.append(el("a", { href: REPORT_URL, target: "_blank", rel: "noopener noreferrer", text: "Zgłoś błąd lub brakujące wydarzenie" }));
   try {
     const st = STATUS;
@@ -189,7 +192,7 @@ function subscribeLink() {
   copy.onclick = async () => {
     try { await navigator.clipboard.writeText(web); copy.textContent = "Skopiowano"; } catch { prompt("Adres kalendarza ICS:", web); }
   };
-  $("subs").replaceChildren(a, " · ", copy);
+  $("subs").replaceChildren(a, node(" · "), copy);
 }
 
 // Start strony krok po kroku: błąd jednego kroku (np. w Safari albo przy starej kopii w pamięci podręcznej)
