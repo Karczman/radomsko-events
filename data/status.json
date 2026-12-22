@@ -11,10 +11,8 @@
    "ok": true,
    "count": 43,
    "titles": 20,
-   "fetched": 46,
-   "dropped": {
-    "past": 3
-   }
+   "fetched": 43,
+   "dropped": {}
   },
   "radomsko_pl": {
    "ok": true,
@@ -24,14 +22,11 @@
    "dropped": {}
   },
   "muzeum": {
-   "ok": false,
-   "error": "ReadTimeout: The read operation timed out",
-   "first_failure": "2026-12-22",
-   "stale": true,
-   "stale_reason": "błąd pobierania",
-   "stale_since": "2026-12-22",
+   "ok": true,
    "count": 0,
-   "titles": 0
+   "titles": 0,
+   "fetched": 0,
+   "dropped": {}
   },
   "mbp": {
    "ok": true,
@@ -49,9 +44,9 @@
   },
   "przedborz": {
    "ok": true,
-   "count": 0,
-   "titles": 0,
-   "fetched": 0,
+   "count": 1,
+   "titles": 1,
+   "fetched": 1,
    "dropped": {}
   },
   "biletyna": {
@@ -70,6 +65,7 @@
   }
  },
  "new": [
+  "518b40959246a0e3",
   "ef4de812ce88391f"
  ],
  "to_complete": []

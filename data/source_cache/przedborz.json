@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "title": "Koncert Noworoczny",
+  "start": "2027-01-03T16:00:00",
+  "all_day": false,
+  "venue": "MDK w Przedborzu",
+  "place": "Przedbórz",
+  "category": "inne",
+  "url": "https://www.mdk.przedborz.pl/kalendarz/2027-01-03/308",
+  "times": [],
+  "source": "przedborz",
+  "confidence": "high",
+  "status": "active"
+ }
+]

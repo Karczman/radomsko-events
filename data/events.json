@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:15:44+01:00",
+ "generated": "2026-12-22T20:51:27+01:00",
  "events": [
   {
    "id": "ebb2ade82caa832f",
@@ -233,6 +233,29 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
+   "last_seen": "2026-12-22",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "518b40959246a0e3",
+   "title": "Koncert Noworoczny",
+   "start": "2027-01-03T16:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK w Przedborzu",
+   "place": "Przedbórz",
+   "lat": 51.08333,
+   "lon": 19.88333,
+   "distance_km": 30.7,
+   "category": "okolice",
+   "url": "https://www.mdk.przedborz.pl/kalendarz/2027-01-03/308",
+   "times": [],
+   "dates": [],
+   "source": "przedborz",
+   "sources": [
+    "przedborz"
+   ],
+   "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "status": "active",
    "confidence": "high"
