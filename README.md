@@ -145,7 +145,7 @@ Dane są też w repo (`data/events.json`). Lokalnie: `python -m core.build` i `p
 Wersje wszystkich pakietów (także pośrednich) są zablokowane z sumami kontrolnymi w `requirements.txt` (produkcja) i `requirements-dev.txt` (testy, ograniczony do tych samych wersji). Workflowy instalują je z `--require-hashes` i sprawdzają spójność (`pip check`), a akcje GitHuba są przypięte do SHA.
 
 - Zmiana zależności w `pyproject.toml` albo aktualizacja wersji: `scripts/update-locks.sh` (z `--upgrade` dla najnowszych zgodnych wersji), potem testy.
-- Dependabot co tydzień otwiera jeden zbiorczy PR dla Pythona i jeden dla akcji (bez dużych wersji major). Po zielonym CI (testy, `pip check`, `pip-audit`) workflow `dependabot-automerge` scala go sam, dokładnie przetestowany commit. Duże wersje i wszystko poza Dependabotem scalasz ręcznie.
+- Dependabot co tydzień otwiera jeden zbiorczy PR dla Pythona i jeden dla akcji (także duże wersje major, bo filtr `ignore` blokowałby też poprawki bezpieczeństwa). Po zielonym CI (testy, `pip check`, `pip-audit`) workflow `dependabot-automerge` scala go sam, dokładnie przetestowany commit, z wyjątkiem PR z wersją major. Te i wszystko poza Dependabotem scalasz ręcznie.
 - CI uruchamia `pip-audit` na zablokowanych zależnościach: znana podatność zatrzymuje build.
 - W repo działają alerty Dependabota, ochrona `main` (bez force-pusha i usuwania), wyłącznie akcje GitHuba przypięte do SHA, skanowanie sekretów z blokadą pushu.
 

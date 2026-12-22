@@ -106,6 +106,8 @@ def test_dependabot_automerge_is_safe_and_limited():
     for cond in ("conclusion == 'success'", "event == 'pull_request'", "actor.login == 'dependabot[bot]'"):
         assert cond in job["if"]
     assert "--match-head-commit" in text and "actions/checkout" not in text
+    # Duże wersje: pomijane przy scalaniu, ale NIE przez `ignore` (blokowałby też poprawki bezpieczeństwa).
+    assert "update-type: version-update:semver-major" in text
     deps = yaml.safe_load((ROOT / ".github/dependabot.yml").read_text("utf-8"))
     for update in deps["updates"]:
-        assert {"dependency-name": "*", "update-types": ["version-update:semver-major"]} in update["ignore"]
+        assert "ignore" not in update

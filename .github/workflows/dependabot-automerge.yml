@@ -33,4 +33,11 @@ jobs:
             echo "Brak otwartego PR Dependabota dla $HEAD_SHA, nic do zrobienia."
             exit 0
           fi
+          # Dependabot zapisuje typ aktualizacji w treści commita (update-type: version-update:semver-…).
+          # Duże wersje (major) zostawiamy do ręcznego przeglądu. Komunikat traktujemy jako dane (grep -F).
+          gh api "repos/$REPO/commits/$HEAD_SHA" --jq '.commit.message' > /tmp/msg.txt
+          if grep -qF 'update-type: version-update:semver-major' /tmp/msg.txt; then
+            echo "PR #$pr zawiera dużą wersję (major): zostawiam do ręcznego przeglądu."
+            exit 0
+          fi
           gh pr merge "$pr" --repo "$REPO" --merge --match-head-commit "$HEAD_SHA"

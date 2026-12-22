@@ -1,5 +1,7 @@
 # Aktualizacje zależności przez PR. Po zielonym CI (testy, pip check, pip-audit) PR scala workflow
-# `dependabot-automerge`. Duże wersje (major) są pomijane: wymagają przeglądu przez człowieka.
+# `dependabot-automerge`, z wyjątkiem dużych wersji (major), które czekają na przegląd człowieka.
+# Celowo BEZ `ignore` dla wersji major: według dokumentacji GitHuba `ignore` obowiązuje też aktualizacje
+# bezpieczeństwa, więc zablokowałby poprawkę podatności wymagającą nowej wersji major.
 # Akcje są przypięte do SHA, więc bez Dependabota nie dostawałyby poprawek bezpieczeństwa.
 version: 2
 updates:
@@ -10,9 +12,6 @@ updates:
     groups:
       actions:
         patterns: ["*"]
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /
     schedule:
@@ -23,6 +22,3 @@ updates:
       python:
         patterns: ["*"]
     open-pull-requests-limit: 3
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
