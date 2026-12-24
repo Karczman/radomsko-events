@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T22:35:17+01:00",
+ "generated": "2026-12-24T22:32:58+01:00",
  "events": [
   {
    "id": "ebb2ade82caa832f",
    "title": "AVENGERS: DOOMSDAY / 2D dubbing",
-   "start": "2026-12-23T14:00:00+01:00",
+   "start": "2026-12-26T15:00:00+01:00",
    "end": "2027-01-02T12:00:00+01:00",
    "all_day": false,
    "venue": "MDK Radomsko",
@@ -24,7 +24,6 @@
     "20:00"
    ],
    "dates": [
-    "2026-12-23",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
@@ -37,43 +36,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "350cd53596e01c46",
-   "title": "AVENGERS: DOOMSDAY / 2D napisy",
-   "start": "2026-12-23T17:00:00+01:00",
-   "end": "2027-01-07T20:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "kino",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-napisy/",
-   "times": [
-    "17:00",
-    "20:00"
-   ],
-   "dates": [
-    "2026-12-23",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-07"
-   ],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -96,7 +59,7 @@
     "mdk"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -126,7 +89,42 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "status": "active",
+   "confidence": "high"
+  },
+  {
+   "id": "350cd53596e01c46",
+   "title": "AVENGERS: DOOMSDAY / 2D napisy",
+   "start": "2026-12-27T20:00:00+01:00",
+   "end": "2027-01-07T20:00:00+01:00",
+   "all_day": false,
+   "venue": "MDK Radomsko",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "kino",
+   "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-napisy/",
+   "times": [
+    "17:00",
+    "20:00"
+   ],
+   "dates": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-07"
+   ],
+   "source": "mdk",
+   "sources": [
+    "mdk"
+   ],
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -151,7 +149,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -181,7 +179,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -205,7 +203,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -231,7 +229,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -254,7 +252,7 @@
     "kamiensk"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -277,7 +275,7 @@
     "przedborz"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -301,7 +299,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -327,7 +325,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -354,7 +352,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -378,7 +376,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -405,7 +403,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -432,7 +430,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -458,7 +456,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -484,7 +482,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -510,7 +508,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -534,7 +532,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -561,7 +559,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -588,7 +586,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -614,7 +612,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -640,7 +638,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -666,7 +664,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -692,7 +690,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -718,7 +716,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -744,7 +742,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -770,7 +768,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -796,7 +794,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -823,7 +821,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -849,7 +847,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -875,7 +873,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -902,7 +900,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -929,7 +927,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -955,7 +953,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -981,7 +979,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1007,7 +1005,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1033,7 +1031,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1059,7 +1057,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1085,7 +1083,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1108,7 +1106,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1131,7 +1129,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   },
@@ -1158,7 +1156,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "active",
    "confidence": "high"
   }
