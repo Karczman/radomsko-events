@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:32:58+01:00",
+ "generated": "2026-12-25T22:36:34+01:00",
  "events": [
   {
    "id": "ebb2ade82caa832f",
@@ -36,7 +36,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -59,7 +59,7 @@
     "mdk"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -89,7 +89,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -124,7 +124,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -149,7 +149,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -179,7 +179,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -203,7 +203,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -229,7 +229,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -252,7 +252,7 @@
     "kamiensk"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -275,7 +275,7 @@
     "przedborz"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -299,7 +299,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -325,7 +325,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -352,7 +352,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -376,7 +376,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -403,7 +403,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -430,7 +430,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -456,7 +456,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -482,7 +482,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -508,7 +508,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -532,7 +532,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -559,7 +559,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -586,7 +586,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -612,7 +612,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -638,7 +638,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -664,7 +664,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -690,7 +690,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -716,7 +716,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -742,7 +742,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -768,7 +768,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -794,7 +794,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -821,7 +821,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -847,7 +847,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -873,7 +873,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -900,7 +900,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -927,7 +927,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -953,7 +953,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -979,7 +979,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1005,7 +1005,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1031,7 +1031,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1057,7 +1057,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1083,7 +1083,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1106,7 +1106,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1129,7 +1129,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   },
@@ -1156,7 +1156,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "active",
    "confidence": "high"
   }
