@@ -11,5 +11,18 @@
   "source": "kamiensk",
   "confidence": "high",
   "status": "active"
+ },
+ {
+  "title": "Turniej Halowej Piłki Nożnej o Puchar Burmistrza Kamieńska",
+  "start": "2027-01-09T09:00:00",
+  "all_day": false,
+  "venue": "Hala Widowiskowo-Sportowa w Kamieńsku",
+  "place": "Kamieńsk",
+  "category": "inne",
+  "url": "https://kamiensk.pl/kalendarz/09-01-2027/85",
+  "times": [],
+  "source": "kamiensk",
+  "confidence": "high",
+  "status": "active"
  }
 ]

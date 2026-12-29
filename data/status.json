@@ -9,9 +9,9 @@
   },
   "mdk": {
    "ok": true,
-   "count": 40,
-   "titles": 23,
-   "fetched": 40,
+   "count": 32,
+   "titles": 22,
+   "fetched": 32,
    "dropped": {}
   },
   "radomsko_pl": {
@@ -37,9 +37,9 @@
   },
   "kamiensk": {
    "ok": true,
-   "count": 1,
-   "titles": 1,
-   "fetched": 1,
+   "count": 2,
+   "titles": 2,
+   "fetched": 2,
    "dropped": {}
   },
   "przedborz": {
@@ -64,6 +64,9 @@
    "dropped": {}
   }
  },
- "new": [],
+ "new": [
+  "1f453801b0ef53dc",
+  "0d2b2485811c2f88"
+ ],
  "to_complete": []
 }
