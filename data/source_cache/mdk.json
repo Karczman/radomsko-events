@@ -1,32 +1,6 @@
 [
  {
   "title": "AVENGERS: DOOMSDAY / 2D dubbing",
-  "start": "2026-12-30T14:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "AVENGERS: DOOMSDAY / 2D dubbing",
-  "start": "2026-12-30T20:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-dubbing/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "AVENGERS: DOOMSDAY / 2D dubbing",
   "start": "2027-01-02T10:00:00",
   "all_day": false,
   "venue": "MDK Radomsko",
@@ -156,19 +130,6 @@
   "status": "active"
  },
  {
-  "title": "Ferie 2027",
-  "start": "2026-12-30T00:00:00",
-  "all_day": true,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "inne",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/ferie-2027/",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
   "title": "Balet „Romeo i Julia”",
   "start": "2027-01-05T17:00:00",
   "all_day": false,
@@ -190,19 +151,6 @@
   "category": "scena",
   "url": "https://mdkradomsko.pl/skrót-wydarzenia/03-01-2027-koncert-radomnszczanskiej-orkiestry-karnawalowej-p-gladki/",
   "ticket_url": "https://www.bilety24.pl/kup-bilet-na-1546-koncert-radomnszczanskiej-orkiestry-karnawalowej-p-gladki-170347?id=1021167",
-  "times": [],
-  "source": "mdk",
-  "confidence": "high",
-  "status": "active"
- },
- {
-  "title": "AVENGERS: DOOMSDAY / 2D napisy",
-  "start": "2026-12-30T17:00:00",
-  "all_day": false,
-  "venue": "MDK Radomsko",
-  "place": "Radomsko",
-  "category": "kino",
-  "url": "https://mdkradomsko.pl/skrót-wydarzenia/avengers-doomsday-2d-napisy/",
   "times": [],
   "source": "mdk",
   "confidence": "high",
