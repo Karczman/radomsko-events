@@ -1,53 +1,6 @@
 {
- "generated": "2026-12-31T23:13:43+01:00",
+ "generated": "2027-01-01T23:27:35+01:00",
  "events": [
-  {
-   "id": "c50acc8b6487a9b9",
-   "title": "Koncert Sylwestrowy Kasi Dąbrowskiej z zespołem",
-   "start": "2026-12-31T20:00:00+01:00",
-   "all_day": false,
-   "venue": "MDK Radomsko",
-   "place": "Radomsko",
-   "lat": 51.06667,
-   "lon": 19.45,
-   "distance_km": 0.4,
-   "category": "scena",
-   "url": "https://mdkradomsko.pl/skrót-wydarzenia/31-12-2026r-koncert-sylwestrowy-kasi-dabrowskiej-z-zespolem/",
-   "ticket_url": "https://www.bilety24.pl/koncert/1546-feeling-good-czyli-radosc-w-standardzie-166361?id=999842",
-   "times": [],
-   "dates": [],
-   "source": "mdk",
-   "sources": [
-    "mdk"
-   ],
-   "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
-   "status": "active",
-   "confidence": "high"
-  },
-  {
-   "id": "4ea1aa429860fdce",
-   "title": "Sylwestrowa Potańcówka pod Gwiazdami w Kamieńsku",
-   "start": "2026-12-31T21:30:00+01:00",
-   "all_day": false,
-   "venue": "Pl. Wolności",
-   "place": "Kamieńsk",
-   "lat": 51.2,
-   "lon": 19.5,
-   "distance_km": 15.3,
-   "category": "okolice",
-   "url": "https://kamiensk.pl/kalendarz/31-12-2026/84",
-   "times": [],
-   "dates": [],
-   "source": "kamiensk",
-   "sources": [
-    "kamiensk"
-   ],
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
-   "status": "active",
-   "confidence": "high"
-  },
   {
    "id": "05bad813bf8d3107",
    "title": "PRZEZ ŚCIANĘ / 2D",
@@ -83,7 +36,7 @@
     "mdk"
    ],
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -108,7 +61,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -131,7 +84,7 @@
     "przedborz"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -155,7 +108,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -185,7 +138,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -210,7 +163,7 @@
     "mdk"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -235,7 +188,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -261,7 +214,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -284,7 +237,7 @@
     "kamiensk"
    ],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -310,7 +263,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -337,7 +290,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -361,7 +314,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -388,7 +341,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -415,7 +368,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -441,7 +394,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -467,7 +420,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -493,7 +446,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -517,7 +470,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -544,7 +497,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -571,7 +524,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -597,7 +550,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -623,7 +576,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -649,7 +602,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -675,7 +628,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -701,7 +654,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -727,7 +680,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -753,7 +706,7 @@
     "mdk"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -779,7 +732,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -806,7 +759,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -832,7 +785,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -858,7 +811,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -885,7 +838,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -912,7 +865,7 @@
     "ebilet"
    ],
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -938,7 +891,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -964,7 +917,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -990,7 +943,7 @@
     "biletyna"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -1016,7 +969,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -1042,7 +995,7 @@
     "biletyna"
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -1068,7 +1021,7 @@
     "biletyna"
    ],
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -1091,7 +1044,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -1114,7 +1067,7 @@
     "mdk"
    ],
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
   },
@@ -1141,9 +1094,55 @@
     "biletyna"
    ],
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "status": "active",
    "confidence": "high"
+  },
+  {
+   "id": "b8a14e37f8cc6506",
+   "title": "Choinkowe cudeńka” w Filii nr 1 – wspólne tworzenie i świąteczna magia!",
+   "start": "2027-12-19T00:00:00+01:00",
+   "all_day": true,
+   "venue": "Miejska Biblioteka Publiczna w Radomsku",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "biblioteka",
+   "url": "https://mbp-radomsko.pl/aktualnosci/wydarzenia/2028-choinkowe-cudenka-w-filii-nr-1-wspolne-tworzenie-i-swiateczna-magia",
+   "times": [],
+   "dates": [],
+   "source": "mbp",
+   "sources": [
+    "mbp"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "status": "active",
+   "confidence": "low"
+  },
+  {
+   "id": "5bd0645722c01c3c",
+   "title": "Warsztaty „Choinkowe cudeńka” w Filii nr 1",
+   "start": "2027-12-19T11:00:00+01:00",
+   "all_day": false,
+   "venue": "Miejska Biblioteka Publiczna w Radomsku",
+   "place": "Radomsko",
+   "lat": 51.06667,
+   "lon": 19.45,
+   "distance_km": 0.4,
+   "category": "biblioteka",
+   "url": "https://mbp-radomsko.pl/aktualnosci/wydarzenia/2022-warsztaty-choinkowe-cudenka-w-filii-nr-1",
+   "times": [],
+   "dates": [],
+   "source": "mbp",
+   "sources": [
+    "mbp"
+   ],
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "status": "active",
+   "confidence": "low"
   }
  ]
 }

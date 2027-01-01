@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "title": "Choinkowe cudeńka” w Filii nr 1 – wspólne tworzenie i świąteczna magia!",
+  "start": "2027-12-19T00:00:00",
+  "all_day": true,
+  "venue": "Miejska Biblioteka Publiczna w Radomsku",
+  "place": "Radomsko",
+  "category": "biblioteka",
+  "url": "https://mbp-radomsko.pl/aktualnosci/wydarzenia/2028-choinkowe-cudenka-w-filii-nr-1-wspolne-tworzenie-i-swiateczna-magia",
+  "times": [],
+  "source": "mbp",
+  "confidence": "low",
+  "status": "active"
+ },
+ {
+  "title": "Warsztaty „Choinkowe cudeńka” w Filii nr 1",
+  "start": "2027-12-19T11:00:00",
+  "all_day": false,
+  "venue": "Miejska Biblioteka Publiczna w Radomsku",
+  "place": "Radomsko",
+  "category": "biblioteka",
+  "url": "https://mbp-radomsko.pl/aktualnosci/wydarzenia/2022-warsztaty-choinkowe-cudenka-w-filii-nr-1",
+  "times": [],
+  "source": "mbp",
+  "confidence": "low",
+  "status": "active"
+ }
+]
